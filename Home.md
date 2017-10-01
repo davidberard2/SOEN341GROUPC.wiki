@@ -15,6 +15,10 @@ Teaching Assistant: Giancarlo Sierra
 | `kkhh001` | Kayne Herrmann |  
 | `LHuss` | Loïc Huss |  
 | `cxt714` | Xintong Chen |  
+  
+### Setup
+Building and running the application requires Android Studio that can be found [here](developer.android.com/android/studio‎).  
+Technologies used to develop the application involve XML, Java and NoSQL cloud database (Firebase).  
 
 ### Tentative Project Sprints
 **Sprint 1:** Setting up the environment.  
@@ -23,7 +27,3 @@ Teaching Assistant: Giancarlo Sierra
 **Sprint 4:** Bug fixing more user feedback.  
 **Sprint 5:** Metrics and evaluation.  
 **Sprint 6:** Testing and wrap up.  
-
-### Setup
-Building and running the application requires Android Studio that can be found [here](developer.android.com/android/studio‎).  
-Technologies used to develop the application involve XML, Java and NoSQL cloud database (Firebase).
