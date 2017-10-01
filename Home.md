@@ -16,11 +16,11 @@ Teaching Assistant: Giancarlo Sierra
 | `LHuss` | Loïc Huss |  
 | `cxt714` | Xintong Chen |  
   
-### Setup
+## Setup
 Building and running the application requires Android Studio that can be found [here](developer.android.com/android/studio‎).  
 Technologies used to develop the application involve XML, Java and NoSQL cloud database (Firebase).  
 
-### Tentative Project Sprints
+## Tentative Project Sprints
 **Sprint 1:** Setting up the environment.  
 **Sprint 2:** Feature implementation. Testing and continuous integration infrastructure setup.  
 **Sprint 3:** More features based on user feedback.  
