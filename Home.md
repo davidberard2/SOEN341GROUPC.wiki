@@ -2,11 +2,13 @@
 This is the repository for GROUP C students from Concordia University's Fall 2017 SOEN 341 course. 
 
 ### Team Members
-Alex Hayeur (Alex-Hayeur)  
-Daniel-Anthony Romero (danielanthonyr)  
-David Bérard (davidberard2)  
-Evan Mateo (melodyvibe)  
-Karen Bie (kwreen)  
-Kayne Herrmann (kkhh001)  
-Loïc Huss (LHuss)  
-Xintong Chen (cxt714)  
+| Username | Name |
+| --- | --- |
+| `Alex-Hayeur` | Alex Hayeur |  
+| `danielanthonyr` | Daniel-Anthony Romero |  
+| `davidberard2` | David Bérard |  
+| `melodyvibe` | Evan Mateo |  
+| `kwreen` | Karen Bie |
+| `kkhh001` | Kayne Herrmann |  
+| `LHuss` | Loïc Huss |  
+| `cxt714` | Xintong Chen |  
