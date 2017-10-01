@@ -17,7 +17,7 @@ Teaching Assistant: Giancarlo Sierra
 | `cxt714` | Xintong Chen |  
   
 ## Setup
-Building and running the application requires Android Studio that can be found [here](developer.android.com/android/studio‎).  
+Building and running the application requires Android Studio that can be found [here](https://developer.android.com/studio/index.html).  
 Technologies used to develop the application involve XML, Java and NoSQL cloud database (Firebase).  
 
 ## Tentative Project Sprints
