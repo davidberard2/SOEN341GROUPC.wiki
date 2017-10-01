@@ -1,7 +1,7 @@
 ## Sprint Goals
 
 ### Content
-* Sprint 1 (September 15th - September 22nd)
+* [Sprint 1](https://github.com/davidberard2/SOEN341GROUPC/wiki/Sprint-Logs#sprint-1): (September 15th - September 22nd)
 * Sprint 2 (September 23nd - October 3rd)
 
 ## Sprint 1
@@ -28,5 +28,5 @@ Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xinto
 The meeting was adjourned at 13h45.  
 Minutes submitted by Kayne Herrmann, approved by GROUP C.  
   
-**Next meething**  
+**Next meeting**  
 Wednesday, September 20th 2017 at 12h. Location TBD.  
