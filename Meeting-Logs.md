@@ -34,7 +34,105 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
 **Next meeting**  
 Wednesday, September 20th 2017 at 12h. Location TBD.  
   
+  
 ## Meeting #2
+**Call to order**  
+The meeting was held at 11h30 on September 15, 2017 at Concordia University 8th floor.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie & Kayne Herrmann.  
+  
+**Open issues**
+* Create a repository
+* Set up Android Studio and link to GitHub
+* Further discuss frameworks
+* Divide the tasks
+* Start project (basics)
+* Discuss features for Sprint 2  
+  
+**Accomplished actions**
+* David created the repository and invited all team members as well as the TA and professor to join.
+* Each team member cloned the repository and set up Android Studio in order to get ready to start the project. 
+* After reviewing the frameworks for the app, the team concluded that Firebase API would be a better choice for a database since the operations are made in Android Studio. Thus, it eliminates the need for scripting.
+* Daniel created tasks and assigned team members to each of them. 
+* A basic database was created and then linked to the native app by using Firebase. Evan made a demo on how to do the latter. 
+* The features to be added for sprint 2 are: Login, sign up and listing page as well as a logout. Also, a basic database will be created in order to support these features. 
+  
+**Adjournment**  
+The meeting was adjourned at 13h00.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Friday, September 22th 2017 at 12h30. Location TBD.  
+  
+  
 ## Meeting #3
+**Call to order**  
+The meeting was held at 12h15 on September 23, 2017 at Concordia University H400-2.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie, Kayne Herrmann and Giancarlo Sierra (TA).  
+  
+**Open issues**
+* Weekly meeting with Giancarlo (TA)
+* Tasks for Sprint 2
+* Resolving gitignore issues  
+  
+**Accomplished actions**
+* Positive feedback from the TA: great work, good current and future ideas. Hisrecommendations: create a branch for each feature, uses labels, use the wiki feature in GitHub to separate the code from documentation and add a
+description of the overall project. Moreover, if possible, minimum of 3 meetings/scrums per week.
+* Tasks for Sprint 2 were distributed to each team member. See issues #6-10.  
+* Refactoring needed to be executed in order to resolve issues with the gitignore.  
+  
+**Adjournment**  
+The meeting was adjourned at 13h30.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Monday, September 25th 2017 on Slack.  
+  
+  
 ## Meeting #4
+**Call to order**  
+The scrum meeting was held at 17h00 on September 25, 2017 on Slack.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Project updates  
+  
+**Accomplished actions**
+* Update status on team member’s tasks for Sprint 2.
+* Chen demonstrated the logo for the app.  
+* Key fields/features for the sign up page were chosen and agreed upon.  
+  
+**Adjournment**  
+The meeting was adjourned at 17h30.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Wednesday, September 27 2017 at 11h30, Concordia University H431.  
+  
+  
 ## Meeting #5
+**Call to order**  
+The scrum meeting was held at 11h30 on September 27, 2017 at Concordia H431.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Project updates  
+  
+**Accomplished actions**
+* Update on tasks for Sprint 2:  
+    * Login page is nearly completed (after testing, a bug was found, hence needs to be resolved).
+    * Sign up page, listing page and the database are in progress. The other features will gradually be implemented.
+  
+**Adjournment**  
+The meeting was adjourned at 11h40.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Friday, September 29 2017 at 12h15, Concordia University H400-2.
