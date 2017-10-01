@@ -1,15 +1,13 @@
 ## Meeting Minutes
 
 ### Content
-* [Meeting 1](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-1) September 15, 2017
+* [Meeting 1](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-1) on September 15, 2017
 * September 20, 2017
 * September 23, 2017
 * September 25, 2017
 * September 27, 2017 
 
 ## Meeting #1
->September 15, 2017  
-  
 **Call to order**  
 The meeting was held at 12h30 on September 15, 2017 at Concordia University H400-2.  
   
