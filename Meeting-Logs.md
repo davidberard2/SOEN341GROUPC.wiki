@@ -14,12 +14,12 @@ The meeting was held at 12h30 on September 15, 2017 at Concordia University H400
 **Attendees**  
 Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie & Kayne Herrmann.  
   
-**Open issues**  
+**Open issues**
 * Introduction of team members  
 * Technologies to be used for the project  
 * Pick a team leader  
   
-**Accomplished actions**  
+**Accomplished actions**
 * Each team member introduced themselves and discussed past coding experience (frameworks and languages used, as well as past projects).  
 * A poll was conducted in order to decide whether the project would be built as a web or native (Android) app. Hence, the latter was chosen.
 * Java (back-end), XML (front-end) and SQL (database) will be the technologies utilized for creating the app. 
