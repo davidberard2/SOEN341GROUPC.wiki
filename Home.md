@@ -1,2 +1,1 @@
-# Concordia University, SOEN 341, Fall 2017 
-# GROUP C
+# SOEN 341, GROUP C
