@@ -1,4 +1,4 @@
-## Sprint Information
+## Sprint Goals
 
 ### Content
 1. Sprint 1
