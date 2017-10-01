@@ -2,10 +2,10 @@
 
 ### Content
 * [Meeting 1](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-1) on September 15, 2017
-* September 20, 2017
-* September 23, 2017
-* September 25, 2017
-* September 27, 2017 
+* [Meeting 2](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-2) on September 20, 2017
+* [Meeting 3](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-3) on September 23, 2017
+* [Meeting 4](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-4) on September 25, 2017
+* [Meeting 5](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-5) on September 27, 2017 
 
 ## Meeting #1
 **Call to order**  
@@ -33,3 +33,8 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
   
 **Next meeting**  
 Wednesday, September 20th 2017 at 12h. Location TBD.  
+  
+## Meeting #2
+## Meeting #3
+## Meeting #4
+## Meeting #5
