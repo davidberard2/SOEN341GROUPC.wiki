@@ -18,7 +18,7 @@ Teaching Assistant: Giancarlo Sierra
 
 ### Tentative Project Sprints
 **Sprint 1:** Setting up the environment.  
-**Sprint 2:** Feature implementation. Setting up testing infrastructure and continuous integration infrastructure.  
+**Sprint 2:** Feature implementation. Testing and continuous integration infrastructure setup.  
 **Sprint 3:** More features based on user feedback.  
 **Sprint 4:** Bug fixing more user feedback.  
 **Sprint 5:** Metrics and evaluation.  
