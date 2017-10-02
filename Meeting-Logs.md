@@ -5,7 +5,8 @@
 * [Meeting 2](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-2) on September 20, 2017
 * [Meeting 3](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-3) on September 23, 2017
 * [Meeting 4](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-4) on September 25, 2017
-* [Meeting 5](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-5) on September 27, 2017 
+* [Meeting 5](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-5) on September 27, 2017
+* [Meeting 6](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-6) on September 29, 2017 
 
 ## Meeting #1
 **Call to order**  
@@ -136,3 +137,37 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
   
 **Next meeting**  
 Friday, September 29 2017 at 12h15, Concordia University H400-2.
+
+
+## Meeting #6
+**Call to order**  
+The meeting was held at 12h15 on September 29, 2017 at Concordia H400-2.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, Evan Mateo, Xintong Chen, Karen Bie, Kayne Herrmann and Giancarlo Sierra (TA).  
+  
+**Open issues**
+* Weekly update meeting with Giancarlo (TA)  
+* Updates and planning for the days leading to Sprint 2’s deadline (within the team) 
+  
+**Accomplished actions**
+* Weekly meeting topics: 
+    * Asked questions regarding the grading for Sprint 1.
+    * Giancarlo suggested to use user’s stories to explain features for Sprint 3. He also handed out an example of                  user’s stories.      
+    * Implementing Travis CI, for building and continuous integration.
+    * Possibility of referencing wiki items to issues.  
+    * Brief discussion of Burndown Charts (for future sprint) 
+* Topics discussed within the team afterwards: 
+    * An update on the progress of each team member’s feature implementation was discussed. 
+    * Loïc reminded every team member to do a pull request before merging to the master branch and to give a   detailed comment before accepting the pull request.                                                                       
+  
+**Adjournment**  
+The meeting was adjourned at 13h00.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+
+  
+**Next meeting**  
+Monday, October 2 2017 at 15h00, on Slack.  
+ 
+  
+  
