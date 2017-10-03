@@ -1,7 +1,7 @@
 ## User Stories
 
 ### Content
-* [Sprint 3](https://github.com/davidberard2/SOEN341GROUPC/wiki/Stories-Logs#stories-3) 
+* [Sprint 3](https://github.com/davidberard2/SOEN341GROUPC/wiki/User-Stories-Logs#User-Story-1) 
 
 
 ## Sprint #3
