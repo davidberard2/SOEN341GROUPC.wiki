@@ -10,4 +10,5 @@ I purchased a set of bicycle tires from a person, but when they arrived they wer
 
 **User Story 2**  
 Browsing a list of items, I would like to be able to save/favorite/bookmark items. These items should be listed in my profile page.  
+
 **User Story 3** 
