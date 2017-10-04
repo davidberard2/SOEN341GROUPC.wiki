@@ -1,14 +1,22 @@
-# Naming xml activities
+# Naming xml 
 
-Concatenate the string "activity_" and the one word description respecting standard numanclature.
+For Activities, concatenate the string "activity_" and the one word description respecting standard numanclature.
 
 Ex: activity_signup.xml
 
+For Fragments, concatenate the string "fragment_" and the one word description respecting standard numanclature.
+
+Ex: fragment_home.xml
+
 # Naming java activities
 
-Concatenate the one word description and the word "Activity" as shown here ONEWORDActivity.
+Concatenate the one word description and the word "Activity".
 
 Ex:  SignUpActivity
+
+Concatenate the one word description and the word "Fragment".
+
+Ex:  HomeFragment
 
 # Naming widget in accordance to type and activity
 
