@@ -17,17 +17,17 @@ Items: Parent of all items.
   - SubCategoryID: ID of the sub-category to which it belongs.
 
 Categories: Parent of all categories.
-* CategoryID: Parent of all sub-categories. Needs to be a unique category id.
- * Name: Name of the Category -- One name per category.
- * SubcategoryID: Parent of subcategory information. -- Can be many sub-categories per category.
-  * Name: Name of the subcategory
+- CategoryID: Parent of all sub-categories. Needs to be a unique category id.
+  - Name: Name of the Category -- One name per category.
+  - SubcategoryID: Parent of subcategory information. -- Can be many sub-categories per category.
+     - Name: Name of the subcategory
 
 UserData: Parent of all users' data
-* UID: Firebase's Unique Identifier for that user.
- * FirstName: First name of the user
- * LastName: Last name of the user
- * Phone: Phone number
- * Zip: Zip code
+- UID: Firebase's Unique Identifier for that user.
+  - FirstName: First name of the user
+  - LastName: Last name of the user
+  - Phone: Phone number
+  - Zip: Zip code
 
 
     
