@@ -18,7 +18,7 @@ For **Fragments**, concatenate the one word description and the word "Fragment".
 
 Ex:  HomeFragment
 
-# Naming widget in accordance to type and activity
+# Naming widget
 
 Concatenate the widget name (e.g. firstName) and  the widget type initials (e.g. ET for editText).
 
