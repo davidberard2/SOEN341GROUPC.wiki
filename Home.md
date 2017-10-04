@@ -20,6 +20,8 @@ Teaching Assistant: Giancarlo Sierra
 Building and running the application requires Android Studio that can be found [here](https://developer.android.com/studio/index.html).  
 Technologies used to develop the application involve XML, Java and NoSQL cloud database (Firebase).  
 
+You can see the database layout [here](https://github.com/davidberard2/SOEN341GROUPC/wiki/Database-Layout)
+
 ## Tentative Project Sprints
 **Sprint 1:** Setting up the environment.  
 **Sprint 2:** Feature implementation. Testing and continuous integration infrastructure setup.  
