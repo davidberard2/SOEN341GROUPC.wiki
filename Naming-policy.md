@@ -8,7 +8,7 @@ For **Fragments**, concatenate the string "fragment_" and the one word descripti
 
 Ex: fragment_home.xml
 
-# Naming java activities
+# Naming java
 
 For **Activities**, concatenate the one word description and the word "Activity".
 
