@@ -9,7 +9,7 @@ Password: Encrypted password. Not accessible. Authentication is handled by Fireb
 
 Database format:
 Items: Parent of all items.
-..-Item id: Parent of item data. Needs to be a unique item id.
+⋅⋅*Item id: Parent of item data. Needs to be a unique item id.
 --Name: Name of the item
 --Price: Price of the item
 --ImageURL: Link to the item's image.
@@ -29,6 +29,7 @@ UserData: Parent of all users' data
 --Phone: Phone number
 --Zip: Zip code
 
+⋅⋅*Test?
 
 
 
