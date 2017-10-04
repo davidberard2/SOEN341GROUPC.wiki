@@ -3,9 +3,9 @@ This is the data layout that we will be using in our Firebase database. Since ev
 Firebase has two main sections: Authentication (where login data i.e. email is kept along with an encrypted password) and Database (where the rest of the data is stored).
 
 Authentication format: 
-* Identifier: User's email
-* User UID: User's unique identifier string
-* Password: Encrypted password. Not accessible. Authentication is handled by Firebase. This means that you send an identifier (email) to firebase along with a string password, and Firebase will respond whether or not the login was successful.
+- Identifier: User's email
+- User UID: User's unique identifier string
+- Password: Encrypted password. Not accessible. Authentication is handled by Firebase. This means that you send an identifier (email) to firebase along with a string password, and Firebase will respond whether or not the login was successful.
 
 Database format:
 Items: Parent of all items.
