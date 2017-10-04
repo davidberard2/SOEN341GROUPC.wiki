@@ -9,12 +9,12 @@ Authentication format:
 
 Database format:
 Items: Parent of all items.
-* Item id: Parent of item data. Needs to be a unique item id.
- *  Name: Name of the item
- * Price: Price of the item
- * ImageURL: Link to the item's image.
- * CategoryID: ID of the category to which it belongs.
- * SubCategoryID: ID of the sub-category to which it belongs.
+- Item id: Parent of item data. Needs to be a unique item id.
+ -  Name: Name of the item
+ - Price: Price of the item
+ - ImageURL: Link to the item's image.
+ - CategoryID: ID of the category to which it belongs.
+ - SubCategoryID: ID of the sub-category to which it belongs.
 
 Categories: Parent of all categories.
 * CategoryID: Parent of all sub-categories. Needs to be a unique category id.
