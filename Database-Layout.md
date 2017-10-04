@@ -3,31 +3,31 @@ This is the data layout that we will be using in our Firebase database. Since ev
 Firebase has two main sections: Authentication (where login data i.e. email is kept along with an encrypted password) and Database (where the rest of the data is stored).
 
 Authentication format: 
-Identifier: User's email
-User UID: User's unique identifier string
-Password: Encrypted password. Not accessible. Authentication is handled by Firebase. This means that you send an identifier (email) to firebase along with a string password, and Firebase will respond whether or not the login was successful.
+* Identifier: User's email
+* User UID: User's unique identifier string
+* Password: Encrypted password. Not accessible. Authentication is handled by Firebase. This means that you send an identifier (email) to firebase along with a string password, and Firebase will respond whether or not the login was successful.
 
 Database format:
 Items: Parent of all items.
 * Item id: Parent of item data. Needs to be a unique item id.
-* * Name: Name of the item
-* * Price: Price of the item
-* * ImageURL: Link to the item's image.
-* * CategoryID: ID of the category to which it belongs.
-* * SubCategoryID: ID of the sub-category to which it belongs.
+ * Name: Name of the item
+ * Price: Price of the item
+ * ImageURL: Link to the item's image.
+ * CategoryID: ID of the category to which it belongs.
+ * SubCategoryID: ID of the sub-category to which it belongs.
 
 Categories: Parent of all categories.
 * CategoryID: Parent of all sub-categories. Needs to be a unique category id.
-* * Name: Name of the Category -- One name per category.
-* * SubcategoryID: Parent of subcategory information. -- Can be many sub-categories per category.
-* * * Name: Name of the subcategory
+ * Name: Name of the Category -- One name per category.
+ * SubcategoryID: Parent of subcategory information. -- Can be many sub-categories per category.
+  * Name: Name of the subcategory
 
 UserData: Parent of all users' data
 * UID: Firebase's Unique Identifier for that user.
-* * FirstName: First name of the user
-* * LastName: Last name of the user
-* * Phone: Phone number
-* * Zip: Zip code
+ * FirstName: First name of the user
+ * LastName: Last name of the user
+ * Phone: Phone number
+ * Zip: Zip code
 
 
     
