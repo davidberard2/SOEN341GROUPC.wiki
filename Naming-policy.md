@@ -14,13 +14,13 @@ For **Activities**, concatenate the one word description and the word "Activity"
 
 Ex:  SignUpActivity
 
-Concatenate the one word description and the word "Fragment".
+For **Fragments**, concatenate the one word description and the word "Fragment".
 
 Ex:  HomeFragment
 
 # Naming widget in accordance to type and activity
 
-For **Fragments**, concatenate the widget name (e.g. firstName) and  the widget type initials (e.g. ET for editText).
+Concatenate the widget name (e.g. firstName) and  the widget type initials (e.g. ET for editText).
 
 Ex: firstNameET
 
