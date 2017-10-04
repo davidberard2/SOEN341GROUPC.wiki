@@ -7,6 +7,7 @@
 * [Meeting 4](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-4) on September 25, 2017
 * [Meeting 5](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-5) on September 27, 2017
 * [Meeting 6](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-6) on September 29, 2017 
+* [Meeting 7](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-7) on October 02, 2017
 
 ## Meeting #1
 **Call to order**  
@@ -104,7 +105,7 @@ Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xinto
 * Project updates  
   
 **Accomplished actions**
-* Update status on team member’s tasks for Sprint 2.
+* Update status on the team member’s tasks for Sprint 2.
 * Chen demonstrated the logo for the app.  
 * Key fields/features for the sign up page were chosen and agreed upon.  
   
@@ -168,6 +169,27 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
   
 **Next meeting**  
 Monday, October 2 2017 at 15h00, on Slack.  
- 
+
+## Meeting #7
+**Call to order**  
+The scrum meeting was held at 15h00 on October 02, 2017 on Slack.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Project updates   
+  
+**Accomplished actions**
+* Update status on the team member’s tasks for Sprint 2.
+* Ran into issues when trying to implement the filter a RecyclerView with a SearchView. More time to understand and grasp the concept of RecyclerView is needed. This tasks should have been implement by at least 2 people. 
+* A naming convention for branches was suggested by Loïc. Essentially, naming a branch by the feature being implemented rather than by the person's name. 
+  
+**Adjournment**  
+The meeting was adjourned at 15h30.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Wednesday, October 04 2017 at 11h30, Concordia University H431. 
   
   
