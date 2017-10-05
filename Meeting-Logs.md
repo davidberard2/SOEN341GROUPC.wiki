@@ -8,7 +8,7 @@
 * [Meeting 5](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-5) on September 27, 2017
 * [Meeting 6](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-6) on September 29, 2017 
 * [Meeting 7](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-7) on October 02, 2017
-
+* [Meeting 8](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-8) on October 04, 2017
 ## Meeting #1
 **Call to order**  
 The meeting was held at 12h30 on September 15, 2017 at Concordia University H400-2.  
@@ -190,6 +190,33 @@ The meeting was adjourned at 15h30.
 Minutes submitted by Kayne Herrmann, approved by GROUP C.  
   
 **Next meeting**  
-Wednesday, October 04 2017 at 11h30, Concordia University H431. 
+Wednesday, October 04 2017 at 11h30, Webster New Zealand Room. 
+
+
+## Meeting #8
+**Call to order**  
+The meeting was held at 11h30 on October 04, 2017 at Webster New Zealand Room.  
   
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Merging features to Master branch
+* Merge conflicts
+* Issues with Travis CI 
+
+  
+**Accomplished actions**
+* Every complete feature was merge to the Master branch. 
+* Many merge conflicts were resolved. 
+* Travis CI caused many errors. Thus this issue was resolved by adding licences and two lines of code. 
+* A detailed database layout was written in the wiki in order to demonstrate how the later operates with our project. Additionally, naming conventions were added to the wiki in order that team members stay consistent when creating elements in java, xml or for widgets. 
+
+**Adjournment**  
+The meeting was adjourned at 14h30.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Friday, October 06 2017 at 12h15, Concordia University H400-2.
+
   
