@@ -23,18 +23,18 @@ I would like to easily navigate, through the listings, inbox, system settings an
 
 
 ## Sprint #3
-**User Story 1**  
+**User Story 5**  
 
 I purchased a set of bicycle tires from a person, but when they arrived they were in much worse condition than the seller advertised. I would like a way to report people on the app who do this so other people can be aware their good may be misleading. It could be a simple icon visible from their profile or their listings to warn others.
 
-**User Story 2**  
+**User Story 6**  
 
 Browsing a list of items, I would like to be able to save/favorite/bookmark items. These items should be listed in my profile page so that I can view them in the future.   
 
-**User Story 3** 
+**User Story 7** 
 
 When finding an item for sale of interest, I would like to have a detailed description once I select that specific items. This feature will allow me to see important details which may not be visible in a picture (ie. inoperable car).
 
-**User Story 4** 
+**User Story 8** 
 
 When browsing items for sale, I would like to have a picture which corresponds to the item for sale. This will allow me to see the condition in which the item I would like to purchase, is in. Hence, it will increase my filtering process when looking through items with similar descriptions. 
