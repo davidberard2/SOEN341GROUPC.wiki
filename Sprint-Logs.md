@@ -15,12 +15,12 @@
 
 **Features**
 
-1) Login Page (Evan)
-2) Sign Up Page (David Bérard)
-3) Bottom Navigation Menu (Alex)
-4) Listing Page (Loic, Daniel, Kayne)
-5) Profile Page (Karen)
-5) Implementation of Logos (Chen)
+1) Login Page
+2) Sign Up Page 
+3) Bottom Navigation Menu 
+4) Listing Page 
+5) Profile Page 
+5) Implementation of Logos 
 
 **Tasks**
 * Plan features of sprint 3
@@ -29,12 +29,17 @@
 ## Sprint #3
 
 **Features**
-1) Report Function (Kayne)
-2) Favourites List (Karen, Evan)
-3) Item Details Page (Loic, Chen)
-4) Image uploading and viewing (Daniel, David)
-5) Expansion of Menu Functions (Alex)
+1) Report Function
+2) Favourites List 
+3) Item Details Page
+4) Image uploading and viewing 
+5) Expansion of Menu Functions 
 
 **Tasks**
 * Plan tasks for sprint 4
 * Continuous Integration
+
+## Sprint #4
+
+**Features**
+TBD
