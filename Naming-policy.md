@@ -1,3 +1,13 @@
+# Naming Branches
+
+format: sXfeaturename  
+
+sX: Sprint number X
+
+featurename: Name of your feature, all lowercase.
+
+Ex: s2signup (for Sprint 2 - feature sign up)
+
 # Naming xml 
 
 For **Activities**, concatenate the string "activity_" and the one word description respecting standard numanclature.
