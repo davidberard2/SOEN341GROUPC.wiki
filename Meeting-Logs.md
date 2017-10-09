@@ -9,6 +9,8 @@
 * [Meeting 6](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-6) on September 29, 2017 
 * [Meeting 7](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-7) on October 02, 2017
 * [Meeting 8](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-8) on October 04, 2017
+* [Meeting 9](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-9) on October 06, 2017
+
 ## Meeting #1
 **Call to order**  
 The meeting was held at 12h30 on September 15, 2017 at Concordia University H400-2.  
@@ -219,4 +221,31 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
 **Next meeting**  
 Friday, October 06 2017 at 12h15, Concordia University H400-2.
 
+## Meeting #9
+**Call to order**  
+The meeting was held at 12h15 on October 6th, 2017 at Concordia University H400-2.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie, Kayne Herrmann and Giancarlo Sierra (TA).  
+  
+**Open issues**
+* Weekly meeting with Giancarlo (TA)
+* Tasks for Sprint 3
+  
+  
+**Accomplished actions**
+* Feedback from TA: Mostly just adjustment and improvement
+    * Add labels with name of feature
+    * The title of user story should hold the feature’s name rather than numbering the user stories 1-8 
+    * Add a reference in the user story to its specific issue (for the customer)
+    * Add a backlog for features to be implemented later (incase features take longer to implement than expected)
+    * We should assign people to tasks after the sprint starts (part of agile which we will soon learn)
+* Tasks for Sprint 3 were briefly discussed. Each team member gave their inputs on which feature from the backlog should be prioritized.
+  
+**Adjournment**  
+The meeting was adjourned at 13h45.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Tuesday, October 10th 2017 on Slack. 
   
