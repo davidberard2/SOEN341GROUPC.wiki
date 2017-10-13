@@ -10,7 +10,8 @@ Authentication format:
 Database format:
 Items: Parent of all items.
 - Item id: Parent of item data. Needs to be a unique item id.
-  -  Name: Name of the item
+  - Name: Name of the item
+  - UID: User's UID
   - Price: Price of the item
   - ImageURL: Link to the item's image.
   - CategoryID: ID of the category to which it belongs.
