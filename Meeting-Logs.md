@@ -10,6 +10,8 @@
 * [Meeting 7](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-7) on October 02, 2017
 * [Meeting 8](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-8) on October 04, 2017
 * [Meeting 9](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-9) on October 06, 2017
+* [Meeting 10](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-10) on October 10, 2017
+* [Meeting 11](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-11) on October 11, 2017
 
 ## Meeting #1
 **Call to order**  
@@ -121,7 +123,7 @@ Wednesday, September 27 2017 at 11h30, Concordia University H431.
   
 ## Meeting #5
 **Call to order**  
-The scrum meeting was held at 11h30 on September 27, 2017 at Concordia H431.  
+The scrum meeting was held at 11h30 on September 27, 2017 at Concordia University H431.  
   
 **Attendees**  
 Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
@@ -144,7 +146,7 @@ Friday, September 29 2017 at 12h15, Concordia University H400-2.
 
 ## Meeting #6
 **Call to order**  
-The meeting was held at 12h15 on September 29, 2017 at Concordia H400-2.  
+The meeting was held at 12h15 on September 29, 2017 at Concordia University H400-2.  
   
 **Attendees**  
 Daniel Anthony Romero, Loïc Huss, Alex Hayeur, Evan Mateo, Xintong Chen, Karen Bie, Kayne Herrmann and Giancarlo Sierra (TA).  
@@ -221,6 +223,7 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
 **Next meeting**  
 Friday, October 06 2017 at 12h15, Concordia University H400-2.
 
+
 ## Meeting #9
 **Call to order**  
 The meeting was held at 12h15 on October 6th, 2017 at Concordia University H400-2.  
@@ -248,4 +251,49 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
   
 **Next meeting**  
 Tuesday, October 10th 2017 on Slack. 
+
+## Meeting #10
+**Call to order**  
+The scrum meeting was held at 13h00 on October 10, 2017 on Slack.  
   
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Project updates   
+  
+**Accomplished actions**
+* Update status on the team member’s tasks for Sprint 3:
+    * Confirmation of assignees for each tasks were briefly discussed.
+    * Evan fixed a few issues with the sign up/ login page over the weekend. Hence, everyone was asked to pull the latest changes to avoid any possible conflict.
+    * All feedback given by the TA in regards to the GitHub wiki and issues where addressed and refactored over the weekend (please refer to previous meeting minutes for feedback details).
+
+  
+**Adjournment**  
+The meeting was adjourned at 13h10.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Wednesday, October 11 2017 at 11h30, Concordia University H431. 
+
+## Meeting #11
+**Call to order**  
+The scrum meeting was held at 11h30 on October 11, 2017 at Concordia University H431.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Project updates  
+  
+**Accomplished actions**
+* Update on tasks for Sprint 3:  
+    * Image(s) for dummy articles for sale were uploaded. Now, working on the user side, where the seller could upload his/her own image(s).
+    * Enhancement of the menu functionalities, the items description page and the advanced search features are all currently in the process. 
+  
+**Adjournment**  
+The meeting was adjourned at 11h45.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Friday, October 13 2017 at 12h15, Concordia University H400-2.
