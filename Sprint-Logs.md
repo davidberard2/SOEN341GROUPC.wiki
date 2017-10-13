@@ -30,18 +30,19 @@
 ## Sprint #3
 
 **Features**
-1) Report Function
-2) Favourites List 
-3) Item Details Page
-4) Image uploading and viewing 
-5) Expansion of Menu Functions 
+1) Item Details Page
+2) Image uploading and viewing 
+3) Expansion of Menu Functions 
+4) Advanced Search 
 
 **Tasks**
 * Plan tasks for sprint 4
-* Continuous Integration
+* Continuous Integration with test infrastructure ready
+* Burndown Chart 
+* Architecture (block diagram)
 
 ## Sprint #4
 
 **Features**
-
-TBD
+1) Report Function
+2) Favourites List 
