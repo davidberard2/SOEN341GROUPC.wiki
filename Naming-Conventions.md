@@ -1,12 +1,14 @@
 # Naming Branches
 
-format: sXfeaturename  
+format: feature/sXfeaturename  
+
+feature: either fix or feature
 
 sX: Sprint number X
 
 featurename: Name of your feature, all lowercase.
 
-Ex: s2signup (for Sprint 2 - feature sign up)
+Ex: feature/s2signup (for Sprint 2 - feature sign up)
 
 # Naming xml 
 
