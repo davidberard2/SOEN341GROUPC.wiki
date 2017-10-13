@@ -11,6 +11,7 @@ Database format:
 Items: Parent of all items.
 - Item id: Parent of item data. Needs to be a unique item id.
   - Name: Name of the item
+  - Description: Item description
   - UID: User's UID
   - Price: Price of the item
   - ImageURL: Link to the item's image.
