@@ -12,6 +12,9 @@
 * [Meeting 9](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-9) on October 06, 2017
 * [Meeting 10](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-10) on October 10, 2017
 * [Meeting 11](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-11) on October 11, 2017
+* [Meeting 12](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-12) on October 13, 2017
+* [Meeting 13](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-13) on October 16, 2017
+
 
 ## Meeting #1
 **Call to order**  
@@ -297,3 +300,59 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
   
 **Next meeting**  
 Friday, October 13 2017 at 12h15, Concordia University H400-2.
+
+## Meeting #12
+**Call to order**  
+The meeting was held at 12h15 on October 03, 2017 at Concordia University H400-2.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, Evan Mateo, Xintong Chen, Karen Bie, Kayne Herrmann and Giancarlo Sierra (TA).  
+  
+**Open issues**
+* Weekly update meeting with Giancarlo (TA)  
+* Updates and planning for the days leading to Sprint 3’s deadline (within the team) 
+  
+**Accomplished actions**
+* Weekly meeting topics: 
+    * Giancarlo went over the grading for sprint 2. Overall, huge improvement. Minor details such as develop user stories even further and breakdown user stories into more specific tasks. 
+    * For sprint 3, priority features should be completed by the deadline, perform 4-10 Unit testing, add priority points to each issue and create one burndown chart for all milestones. 
+* Team members' update
+    * Quick update status on everyone's current progress. 
+    * Travis CI has yet another problem. Loïc will be looking into it. 
+    * Waffle.io seems to be a good option in order to create a burndown chart, based on each team member's opinion.
+                                                                      
+  
+**Adjournment**  
+The meeting was adjourned at 13h30.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+
+  
+**Next meeting**  
+Monday, October 16 2017 at 13h00, on Slack.  
+
+## Meeting #13
+**Call to order**  
+The scrum meeting was held at 13h00 on October 16, 2017 on Slack.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Project updates   
+  
+**Accomplished actions**
+* Update status for sprint 3 
+    * Travis CI was fixed 
+    * Branch naming conventions are still issues. However, it was addressed in order to avoid mistakes, next time. 
+    * A pull request was intentionally cancelled/closed since a conflict seemed to create an issue. This was later rectified and a new pull request was made. 
+    * On next Wednesday's meeting, all open pull requests will ultimately be reviewed and closed. 
+
+
+  
+**Adjournment**  
+The meeting was adjourned at 13h20.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Wednesday, October 18 2017 at 11h30, Concordia University H431. 
+
