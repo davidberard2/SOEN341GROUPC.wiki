@@ -1,10 +1,10 @@
 ## User Stories
 
 ### Content
-* [Backlog](https://github.com/davidberard2/SOEN341GROUPC/wiki/User-Stories-Logs#Backlog)
-* [Sprint 2](https://github.com/davidberard2/SOEN341GROUPC/wiki/User-Stories-Logs#Sprint-2) 
-* [Sprint 3](https://github.com/davidberard2/SOEN341GROUPC/wiki/User-Stories-Logs#Sprint-3) 
-* [Sprint 4](https://github.com/davidberard2/SOEN341GROUPC/wiki/User-Stories-Logs#Sprint-4) 
+* [Backlog](https://github.com/davidberard2/SOEN341GROUPC/wiki/User-Stories-Logs#backlog)
+* [Sprint 2](https://github.com/davidberard2/SOEN341GROUPC/wiki/User-Stories-Logs#sprint-2) 
+* [Sprint 3](https://github.com/davidberard2/SOEN341GROUPC/wiki/User-Stories-Logs#sprint-3) 
+* [Sprint 4](https://github.com/davidberard2/SOEN341GROUPC/wiki/User-Stories-Logs#sprint-4) 
 
 ## Backlog
 
