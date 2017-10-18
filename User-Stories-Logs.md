@@ -7,12 +7,11 @@
 * [Sprint 4](https://github.com/davidberard2/SOEN341GROUPC/wiki/User-Stories-Logs#Sprint-4) 
 
 ## Backlog
-**[Favourites List](https://github.com/davidberard2/SOEN341GROUPC/issues/28)**
 
 **[Report User](https://github.com/davidberard2/SOEN341GROUPC/issues/25)** 
 
 ## Sprint #2
-**Sign Up/Sign in**
+**[Sign Up/Sign in](https://github.com/davidberard2/SOEN341GROUPC/issues/7)**
 
 I would like to allow users to register and sign into the system, they should do it simply with an email. I am concerned about the security of their passwords, so we need to come up with a way to store passwords securely on the database and some requirements to enforce medium to strong passwords.
 
@@ -20,7 +19,7 @@ I would like to allow users to register and sign into the system, they should do
 
 I want the system to allow any user to browse classified items with ease. I believe that by creating a simple search/filtering system, it will allow buyers to easily navigate to the items of interest. This will reduce the time spent browsing for items. 
 
-**Profile**
+**[Profile](https://github.com/davidberard2/SOEN341GROUPC/issues/10)**
 
 I would like to have a page were all my personal data gets stored so I can view it, hence a profile page. Eventually, I might want to modify my personal information such as name, address, email, method of payment. Also, in the future, I might want to see which item I saved (favourites). 
 
@@ -30,14 +29,7 @@ I would like to easily navigate, through the listings, inbox, system settings an
 
 
 ## Sprint #3
-**[Report User](https://github.com/davidberard2/SOEN341GROUPC/issues/25)**  
-
-I purchased a set of bicycle tires from a person, but when they arrived they were in much worse condition than the seller advertised. I would like a way to report people on the app who do this so other people can be aware their good may be misleading. It could be a simple icon visible from their profile or their listings to warn others.
-
-**[Favourites List](https://github.com/davidberard2/SOEN341GROUPC/issues/28)**  
-
-Browsing a list of items, I would like to be able to save/favorite/bookmark items. These items should be listed in my profile page so that I can view them in the future.   
-
+   
 **[Item Description](https://github.com/davidberard2/SOEN341GROUPC/issues/29)** 
 
 When finding an item for sale of interest, I would like to have a detailed description once I select that specific items. This feature will allow me to see important details which may not be visible in a picture (ie. inoperable car).
@@ -46,4 +38,19 @@ When finding an item for sale of interest, I would like to have a detailed descr
 
 When browsing items for sale, I would like to have a picture which corresponds to the item for sale. This will allow me to see the condition in which the item I would like to purchase, is in. Hence, it will increase my filtering process when looking through items with similar descriptions. 
 
+**[App Icon Image](https://github.com/davidberard2/SOEN341GROUPC/issues/41)** 
+
+As a buyer or seller, I would like the app icon to have a image that clearly states the app's name or defines what the app is about. Hence, it will allow me to recognize it faster on Google Play Store (when downloading the app), as well as on my phone since I have many other apps. Also, by having an image for the app icon, the app appears to be more professional.  
+
 ## Sprint #4
+**[Favourites List](https://github.com/davidberard2/SOEN341GROUPC/issues/28)**  
+
+While browsing the listing's page, I would like to be able to save/favourite/bookmark items of interest by a single click of a button. These items should be listed in my profile page so that I can view them in the future, at my convenience. This would allow me to easily retrieve the items I was previously looking at/were of interest. Thus, it eliminates the need for me to scroll through the listing's page or use the search feature in order to revisit the item previously found. 
+
+**[Add Item(s) for Sale](https://github.com/davidberard2/SOEN341GROUPC/issues/)**  
+
+As a seller, I would like to add my item(s) for sale on the application. Hence, when logged into my account, I would be able to add my item(s) for sale on the home listings page by a click of a button. Essentially, when pressing the button, a form would appear prompting me to add the item's description (ie name, price, short description).
+
+**[Report User](https://github.com/davidberard2/SOEN341GROUPC/issues/25)**  
+
+I purchased a set of bicycle tires from a person, but when they arrived they were in much worse condition than the seller advertised. I would like a way to report people on the app who do this so other people can be aware their good may be misleading. It could be a simple icon visible from their profile or their listings to warn others.
