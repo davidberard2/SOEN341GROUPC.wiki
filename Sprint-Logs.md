@@ -39,10 +39,18 @@
 * Plan tasks for sprint 4
 * Continuous Integration with test infrastructure ready
 * Burndown Chart 
-* Architecture (block diagram)
+
+
 
 ## Sprint #4
 
 **Features**
 1) Report Function
-2) Favourites List 
+2) Add item(s) for sale
+3) Favourites List
+
+**Tasks**
+* Architecture (block diagram) 
+* Continuous Integration with test infrastructure ready
+* Bug fixing
+* Plan tasks for sprint 5
