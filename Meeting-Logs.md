@@ -14,7 +14,8 @@
 * [Meeting 11](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-11) on October 11, 2017
 * [Meeting 12](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-12) on October 13, 2017
 * [Meeting 13](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-13) on October 16, 2017
-
+* [Meeting 14](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-14) on October 18, 2017
+* [Meeting 15](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-15) on October 19, 2017
 
 ## Meeting #1
 **Call to order**  
@@ -347,12 +348,56 @@ Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xinto
     * A pull request was intentionally cancelled/closed since a conflict seemed to create an issue. This was later rectified and a new pull request was made. 
     * On next Wednesday's meeting, all open pull requests will ultimately be reviewed and closed. 
 
-
-  
 **Adjournment**  
 The meeting was adjourned at 13h20.  
 Minutes submitted by Kayne Herrmann, approved by GROUP C.  
   
 **Next meeting**  
-Wednesday, October 18 2017 at 11h30, Concordia University H431. 
+Wednesday, October 18 2017 at 11h30, TBA. 
 
+
+## Meeting #14
+**Call to order**  
+The meeting was held at 11h30 on October 18, 2017 at Webster New Zealand Room.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* JUnit tests
+* Planning for Sprint 4
+* Planning for presentation (in class)
+
+**Accomplished actions**
+* Evan made a quick demo on how to create unit tests 
+* Features and other requirements were further discussed for sprint 4. Features from the backlog will potentially be implemented. Awaiting requirements from "customer".
+* A specific topic of discussion was assigned to each team member for the in class presentation held on Friday the 20th. Hence, Intro: Karen, Technologies, Design & implementation: Loïc and Daniel, Progress: Alex and Kayne, Challenges: David and Chen and finally Demo: Evan.
+
+**Adjournment**  
+The meeting was adjourned at 13h30.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Wednesday, October 19 2017 at 21h00, Slack.
+
+## Meeting #15
+**Call to order**  
+The scrum meeting was held at 21h00 on October 19, 2017 on Slack.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Project updates/ Sprint 3 submission 
+  
+**Accomplished actions**
+* Final pull requests were carefully reviewed and merge to master. We ran into some issues were some pull requests had merge conflicts, so it took a bit more time before the final merge. 
+* Last checkup to make sure all criteria were covered for sprint 3.
+* The team decided to meet tomorrow, 45 mins before class in order to do a last rehearsal, before presenting.
+
+**Adjournment**  
+The meeting was adjourned at 22h30. 
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Friday, October 20 2017 at 12h15, Concordia University H400-2.  
