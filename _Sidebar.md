@@ -1,6 +1,7 @@
 * [Home](https://github.com/davidberard2/SOEN341GROUPC/wiki)
     * [Team Members](https://github.com/davidberard2/SOEN341GROUPC/wiki#team-members)
     * [Setup](https://github.com/davidberard2/SOEN341GROUPC/wiki#setup)
+* [Burndown Charts](https://github.com/davidberard2/SOEN341GROUPC/wiki/Burndown-Charts-Logs)
 * [Database Layout](https://github.com/davidberard2/SOEN341GROUPC/wiki/Database-Layout)
 * [Meeting Minutes](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs)
 * [Naming Conventions](https://github.com/davidberard2/SOEN341GROUPC/wiki/Naming-Conventions)
