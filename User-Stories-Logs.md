@@ -8,7 +8,9 @@
 
 ## Backlog
 
-**[Report User](https://github.com/davidberard2/SOEN341GROUPC/issues/25)** 
+**[Report User](https://github.com/davidberard2/SOEN341GROUPC/issues/25)**  
+
+I purchased a set of bicycle tires from a person, but when they arrived they were in much worse condition than the seller advertised. I would like a way to report people on the app who do this so other people can be aware their good may be misleading. It could be a simple icon visible from their profile or their listings to warn others.
 
 ## Sprint #2
 **[Sign Up/Sign in](https://github.com/davidberard2/SOEN341GROUPC/issues/7)**
@@ -50,7 +52,3 @@ While browsing the listing's page, I would like to be able to save/favourite/boo
 **[Add Item(s) for Sale](https://github.com/davidberard2/SOEN341GROUPC/issues/)**  
 
 As a seller, I would like to add my item(s) for sale on the application. Hence, when logged into my account, I would be able to add my item(s) for sale on the home listings page by a click of a button. Essentially, when pressing the button, a form would appear prompting me to add the item's description (ie name, price, short description).
-
-**[Report User](https://github.com/davidberard2/SOEN341GROUPC/issues/25)**  
-
-I purchased a set of bicycle tires from a person, but when they arrived they were in much worse condition than the seller advertised. I would like a way to report people on the app who do this so other people can be aware their good may be misleading. It could be a simple icon visible from their profile or their listings to warn others.
