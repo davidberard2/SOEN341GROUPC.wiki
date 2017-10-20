@@ -49,6 +49,6 @@ As a buyer or seller, I would like the app icon to have a image that clearly sta
 
 While browsing the listing's page, I would like to be able to save/favourite/bookmark items of interest by a single click of a button. These items should be listed in my profile page so that I can view them in the future, at my convenience. This would allow me to easily retrieve the items I was previously looking at/were of interest. Thus, it eliminates the need for me to scroll through the listing's page or use the search feature in order to revisit the item previously found. 
 
-**[Add Item(s) for Sale](https://github.com/davidberard2/SOEN341GROUPC/issues/)**  
+**[Add Item(s) for Sale](https://github.com/davidberard2/SOEN341GROUPC/issues/48)**  
 
 As a seller, I would like to add my item(s) for sale on the application. Hence, when logged into my account, I would be able to add my item(s) for sale on the home listings page by a click of a button. Essentially, when pressing the button, a form would appear prompting me to add the item's description (ie name, price, short description).
