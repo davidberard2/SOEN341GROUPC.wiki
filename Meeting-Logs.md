@@ -16,6 +16,10 @@
 * [Meeting 13](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-13) on October 16, 2017
 * [Meeting 14](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-14) on October 18, 2017
 * [Meeting 15](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-15) on October 19, 2017
+* [Meeting 16](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-16) on October 20, 2017
+* [Meeting 17](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-17) on October 23, 2017
+* [Meeting 18](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-18) on October 25, 2017
+* [Meeting 19](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-19) on October 27, 2017
 
 ## Meeting #1
 **Call to order**  
@@ -401,3 +405,107 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
   
 **Next meeting**  
 Friday, October 20 2017 at 12h15, Concordia University H400-2.  
+
+## Meeting #16
+**Call to order**  
+The meeting was held at 12h15 on October 20, 2017 at Concordia University H400-2.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, Evan Mateo, Xintong Chen, Karen Bie, Kayne Herrmann and Giancarlo Sierra (TA).  
+  
+**Open issues**
+* Weekly update meeting with Giancarlo (TA)  
+* Planning for Sprint 4 (team)
+  
+**Accomplished actions**
+* Weekly meeting topics: 
+    * Giancarlo was updated on the completion of sprint 3. Additionally, he asked us to send the APK and login username and password in order to test the app.
+    * He also went over a few criteria which will be asked for in sprint 4, such as 4-5 testings and build an architecture diagram. 
+* Team members' update
+    * The team confirmed that they wanted to add/enhance as many features as we can for sprint 4. Thus, the menu will now have a button to add new items (the add item feature will therefore come along), add a favourites tab (where the feature favourites list will be implemented). Furthermore, the profile page will be further enhanced so that users can fully edit their profile to their liking (update their personal information). Finally, a little refactoring will be needed in the listings page in order to tidy it up a bit more (the styling). 
+                                                                      
+  
+**Adjournment**  
+The meeting was adjourned at 13h10.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+
+  
+**Next meeting**  
+Monday, October 23 2017 at 11h30, on Slack.  
+
+
+## Meeting #17
+**Call to order**  
+The scrum meeting was held at 11h30 on October 23, 2017 on Slack.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Discussion of TA email regarding features for sprint 4
+  
+**Accomplished actions**
+* Daniel forwarded the TA email's regarding features for sprint 4. In resume, we have enough features and now the testings should start in order to enhance our current features. In other words, we have done enough work in regards to implementing features for the app.
+* Thus, our team still decided to move on with the new features we are currently implementing since we think that our app will greatly benefit from it. However, all testings and other requests for sprint 4 will be complete before the deadline.
+
+**Adjournment**  
+The meeting was adjourned at 11h45. 
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Wednesday, October 25 2017 at 11h30, Concordia University H431.
+
+
+## Meeting #18
+**Call to order**  
+The scrum meeting was held at 11h30 on October 25, 2017 at Concordia University H431.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Project updates (sprint 4)
+  
+**Accomplished actions**
+* Update on tasks for sprint 4: 
+    * Every feature implementation/enhancement is currently up to date! The menu modification in nearly complete, the refactoring for the listings page is complete, the profile page is in progress as well as the add item(s) and favourites list feature.
+    * On Friday, the menu should be complete and merged to the master branch.
+  
+**Adjournment**  
+The meeting was adjourned at 11h45.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Friday, October 27 2017 at 12h15, Concordia University H400-2.
+
+
+## Meeting #19
+**Call to order**  
+The meeting was held at 12h15 on October 27, 2017 at Concordia University H400-2.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, Evan Mateo, Xintong Chen, Karen Bie, Kayne Herrmann and Giancarlo Sierra (TA).  
+  
+**Open issues**
+* Weekly update meeting with Giancarlo (TA)  
+* Planning for Sprint 4 (team)
+  
+**Accomplished actions**
+* Weekly meeting topics: 
+    * Giancarlo mentioned that our unit test in sprint 4 were not automated and not recognized by Travis CI. This issue will have to be addressed in order to get full marks for sprint 4.
+    * He also went over the criteria for sprint 4: 
+        * Coding practices/styles will have to illustrated in the wiki. These have to be detailed and relevant but also evaluated each time a review is made in a pull request.
+        * Acceptance test will need to be performed for every user story implemented. This will also be displayed in the wiki and will be represented as: steps while using user story, outcome expect and actual outcome. 
+        * For sprint 5, metrics (such as complexity) will be measured by using the understand, from scitools.com tool. Team members should look into this tool (in our spare time) in order to make sure we understand it and make sure its compatible with the android app. Any issues should be reported to Giancarlo so that they can quickly be resolved.
+* Team members' update
+    * Everything is up to date: new features are being implemented and enhancements are nearly complete.
+                                                                      
+**Adjournment**  
+The meeting was adjourned at 12h50.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+
+  
+**Next meeting**  
+Monday, October 30 2017 at 12h30, on Slack.  
+
+
