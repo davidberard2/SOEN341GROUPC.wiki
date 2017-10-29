@@ -494,9 +494,9 @@ Daniel Anthony Romero, Loïc Huss, Alex Hayeur, Evan Mateo, Xintong Chen, Karen 
 * Weekly meeting topics: 
     * Giancarlo mentioned that our unit test in sprint 4 were not automated and not recognized by Travis CI. This issue will have to be addressed in order to get full marks for sprint 4.
     * He also went over the criteria for sprint 4: 
-        * Coding practices/styles will have to illustrated in the wiki. These have to be detailed and relevant but also evaluated each time a review is made in a pull request.
+        * Coding practices/styles will have to be illustrated in the wiki. These have to be detailed and relevant but also evaluated each time a review is made in a pull request.
         * Acceptance test will need to be performed for every user story implemented. This will also be displayed in the wiki and will be represented as: steps while using user story, outcome expect and actual outcome. 
-        * For sprint 5, metrics (such as complexity) will be measured by using the understand, from scitools.com tool. Team members should look into this tool (in our spare time) in order to make sure we understand it and make sure its compatible with the android app. Any issues should be reported to Giancarlo so that they can quickly be resolved.
+        * For sprint 5, metrics (such as complexity) will be measured by using the understand tool, from scitools.com. Team members should look into this tool (in our spare time) in order to make sure we understand it and make sure its compatible with the android app. Any issues should be reported to Giancarlo so that they can quickly be resolved.
 * Team members' update
     * Everything is up to date: new features are being implemented and enhancements are nearly complete.
                                                                       
