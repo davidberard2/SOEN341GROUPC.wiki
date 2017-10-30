@@ -1,7 +1,6 @@
 ## Content
-* [Architecture Organisation](https://github.com/davidberard2/SOEN341GROUPC/wiki/Android-Programming-Practices#Architecture-Organisation)
-* [Resource Organisation](https://github.com/davidberard2/SOEN341GROUPC/wiki/Android-Programming-Practices#Resource-Organisation)
-
+* [Architecture Organisation](https://github.com/davidberard2/SOEN341GROUPC/wiki/Android-Programming-Practices#architecture-organisation)
+* [Resource Organisation](https://github.com/davidberard2/SOEN341GROUPC/wiki/Android-Programming-Practices#resource-organisation)
 
 ## Architecture Organisation
 
