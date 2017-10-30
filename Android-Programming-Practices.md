@@ -1,3 +1,8 @@
+## Content
+* [Architecture Organisation](https://github.com/davidberard2/SOEN341GROUPC/wiki/Android-Programming-Practices#Architecture-Organisation)
+* [Resource Organisation](https://github.com/davidberard2/SOEN341GROUPC/wiki/Android-Programming-Practices#Resource-Organisation)
+
+
 ## Architecture Organisation
 
 ### Use Gradle and its project structure
