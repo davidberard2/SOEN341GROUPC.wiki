@@ -44,7 +44,7 @@ XML files should have the following layout:
 * closer `/>` tags occupy their own line, to facilitate adding new attributes
 
 
-### Styles
+### Styles and Values XML
 
 * Styles are important for reducing code in each XML file, and keeping a consistent theme throughout the application.
 
