@@ -1,4 +1,4 @@
-## Meeting Minutes
+
 
 ## Content
 ### Milestone 1
@@ -24,6 +24,10 @@
 * [Meeting 17](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-17) on October 23, 2017
 * [Meeting 18](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-18) on October 25, 2017
 * [Meeting 19](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-19) on October 27, 2017
+
+## Meeting Minutes
+
+
 
 ## Meeting #1
 **Call to order**  
@@ -511,4 +515,3 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
   
 **Next meeting**  
 Monday, October 30 2017 at 12h30, on Slack.  
-
