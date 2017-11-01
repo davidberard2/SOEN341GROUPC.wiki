@@ -7,8 +7,8 @@
 * Steps to achieve end goal
 * Actual result 
 
-### App Image Icon 
-* This test will evaluate if app image icon (a lime) is apparent on different platforms.
+### [App Image Icon](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
+* This test will evaluate if the app image icon (a lime) is apparent on different platforms.
 * Expected results: The app image icon should appear on the emulator or on the user's android phone.
 * The user should: 
 
