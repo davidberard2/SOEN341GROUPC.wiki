@@ -45,7 +45,7 @@
     * 1 . Launch the app 
     * 2 . Locate and go one of the pages (top right)
     * 3 . Press the settings icon 
-    * 4 . If logged in, a logout button should appear. If logged out out, go to step 5.
-    * 5 . If logged out, a login button should appear.
+    * 4 . If logged in, a logout button should appear. If logged out out, go to step 5
+    * 5 . If logged out, a login button should appear
 
 * Actual results:
