@@ -23,3 +23,16 @@
     * 3 . Locate the app, by looking at the app image icon
 
 * Actual results: The app image icon (a lime) appears on both the emulator and an android phone 
+
+
+### [Advance Search](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
+* This test will evaluate if the app's search feature can filter through the listings.
+* Expected results: The advanced search feature should allow users to filter the listings. Each letter added to the current string in the search should atomically update and should display the listings containing the current string of letter(s) inputted). If no input, no filtering should be performed in the background.
+* The user should: 
+    * 1 . Launch the app 
+    * 2 . Locate and go on the home listings page (far left bottom menu icon)
+    * 4 . Locate and press in the input search area (top of page) 
+    * 5 . Tap a random letter from the keypad 
+    * 6 . Repeat step 3 until desired filtering is achieved 
+
+* Actual results: When a letter is added to the current string in the search, the filtering is atomically updated and displays the listings containing the current string of letter(s) inputted. When there is no input by the user, listings does not change.
