@@ -11,6 +11,7 @@
 * This test will evaluate if app image icon is apparent. The image is a lime.
 * Expected results: The app image icon should appear on the emulator or on the user's android phone.
 * The user should: 
+
     Emulator:
     * 1. Launch Android Studio 
     * 2. Click on emulator icon (green start symbol) 
@@ -20,4 +21,5 @@
     * 1. Launch Android Studio 
     * 2. Download the app on an android phone 
     * 3. Locate the app, by looking at the app image icon
+
 * Actual results: The app image icon (a lime) appears on both the emulator and an android phone 
