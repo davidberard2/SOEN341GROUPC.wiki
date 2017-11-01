@@ -4,6 +4,6 @@
 * [Burndown Charts](https://github.com/davidberard2/SOEN341GROUPC/wiki/Burndown-Charts-Logs)
 * [Database Layout](https://github.com/davidberard2/SOEN341GROUPC/wiki/Database-Layout)
 * [Meeting Minutes](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs)
-* [Naming Conventions](https://github.com/davidberard2/SOEN341GROUPC/wiki/Naming-Conventions)
+* [Coding Practices & Style](https://github.com/davidberard2/SOEN341GROUPC/wiki/Naming-Conventions)
 * [Sprint Goals](https://github.com/davidberard2/SOEN341GROUPC/wiki/Sprint-Logs)
 * [User Stories](https://github.com/davidberard2/SOEN341GROUPC/wiki/User-Stories-Logs)
