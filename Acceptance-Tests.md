@@ -3,9 +3,9 @@
 
 ### Test (User Story)
 * Brief overview 
-* What is expected 
+* Expected results
 * Steps to achieve end goal
-* Actual result 
+* Actual results
 
 ### [App Image Icon](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
 * This test will evaluate if the app image icon (a lime) is apparent on different platforms.
