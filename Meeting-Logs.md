@@ -1,21 +1,25 @@
 ## Meeting Minutes
 
-### Content
+## Content
+### Milestone 1
 * [Meeting 1](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-1) on September 15, 2017
 * [Meeting 2](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-2) on September 20, 2017
 * [Meeting 3](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-3) on September 23, 2017
 * [Meeting 4](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-4) on September 25, 2017
 * [Meeting 5](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-5) on September 27, 2017
+### Milestone 2
 * [Meeting 6](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-6) on September 29, 2017 
 * [Meeting 7](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-7) on October 02, 2017
 * [Meeting 8](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-8) on October 04, 2017
 * [Meeting 9](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-9) on October 06, 2017
 * [Meeting 10](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-10) on October 10, 2017
 * [Meeting 11](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-11) on October 11, 2017
+### Milestone 3
 * [Meeting 12](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-12) on October 13, 2017
 * [Meeting 13](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-13) on October 16, 2017
 * [Meeting 14](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-14) on October 18, 2017
 * [Meeting 15](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-15) on October 19, 2017
+### Milestone 4
 * [Meeting 16](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-16) on October 20, 2017
 * [Meeting 17](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-17) on October 23, 2017
 * [Meeting 18](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-18) on October 25, 2017
@@ -507,5 +511,4 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
   
 **Next meeting**  
 Monday, October 30 2017 at 12h30, on Slack.  
-
 
