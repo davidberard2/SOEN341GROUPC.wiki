@@ -24,8 +24,8 @@
 * [Meeting 17](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-17) on October 23, 2017
 * [Meeting 18](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-18) on October 25, 2017
 * [Meeting 19](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-19) on October 27, 2017
-* [Meeting 20](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-19) on October 30, 2017
-* [Meeting 21](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-19) on November 1, 2017
+* [Meeting 20](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-20) on October 30, 2017
+* [Meeting 21](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-21) on November 1, 2017
 ### Milestone 5
 
 ## Meeting Minutes
