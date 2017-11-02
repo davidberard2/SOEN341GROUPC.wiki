@@ -8,7 +8,7 @@
 * [Sign Up Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#sign-up-test)
 * [Login Button Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#login-button-test)
 * [Profile Page Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#profile-page-test)
-* [Favourites Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#favourites-test)
+* [Favourites Page Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#favourites-page-test)
 * [Add item Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#add-item-test)
 
 ***
