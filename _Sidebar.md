@@ -2,6 +2,7 @@
     * [Team Members](https://github.com/davidberard2/SOEN341GROUPC/wiki#team-members)
     * [Setup](https://github.com/davidberard2/SOEN341GROUPC/wiki#setup)
 * [Acceptance Tests](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests)
+* [Android Programming Practices](https://github.com/davidberard2/SOEN341GROUPC/wiki/Android-Programming-Practices)
 * [Burndown Charts](https://github.com/davidberard2/SOEN341GROUPC/wiki/Burndown-Charts-Logs)
 * [Coding Practices & Styles](https://github.com/davidberard2/SOEN341GROUPC/wiki/Coding-Practices-&-Styles)
 * [Database Layout](https://github.com/davidberard2/SOEN341GROUPC/wiki/Database-Layout)
