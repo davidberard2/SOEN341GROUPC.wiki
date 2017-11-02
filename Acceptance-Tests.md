@@ -148,7 +148,7 @@ The item cards should be displayed exactly as those in the home listings page
     * 3 . If logged out, sign in by going to the profile page.
     * 4 . When logged in, the user can view and select item listing in the favorites listing page.
 
-* Actual results:  The favorites listing page is filled with all the favorite items of the current user. The item cards
+* Actual results: The favorites listing page is filled with all the favorite items of the current user. The item cards
 are displayed exactly as those in the home listings page. / **PASS**
 
 
