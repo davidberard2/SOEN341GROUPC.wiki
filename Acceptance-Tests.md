@@ -1,5 +1,5 @@
 ## Content 
-* [App Image Icon Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests/App-Image-Icon-Test)
+* [App Image Icon Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#app-image-icon-test)
 * Advanced Search Test
 * Settings Icon Test
 * Home Listings Page Test
