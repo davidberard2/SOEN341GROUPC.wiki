@@ -4,7 +4,7 @@
 * [Acceptance Tests](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests)
 * [Android Programming Practices](https://github.com/davidberard2/SOEN341GROUPC/wiki/Android-Programming-Practices)
 * [Burndown Charts](https://github.com/davidberard2/SOEN341GROUPC/wiki/Burndown-Charts-Logs)
-* [Coding Practices & Styles](https://github.com/davidberard2/SOEN341GROUPC/wiki/Coding-Practices-&-Styles)
+* [Naming Conventions](https://github.com/davidberard2/SOEN341GROUPC/wiki/Naming-Conventions)
 * [Database Layout](https://github.com/davidberard2/SOEN341GROUPC/wiki/Database-Layout)
 * [Meeting Minutes](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs)
 * [Sprint Goals](https://github.com/davidberard2/SOEN341GROUPC/wiki/Sprint-Logs)
