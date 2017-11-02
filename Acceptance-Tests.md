@@ -84,3 +84,15 @@
     * 6 . Locate and navigate to the favourites page with the bottom menu (right most tab)
 
 * Actual results: Every tab in the bottom menu works and represents the correct content (the exact content for each page is represented in another test).
+
+
+### [Login Button Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
+* This test will evaluate if the user is able to input the required date in order to successfully login
+* Expected results: Current app user should be able to input personal email address and password which should allow the user to login into his/her personal account.
+* The user should: * This is for any login button throughout the app*
+    * 1 . Press login button
+    * 2 . Input email address (linked to account)
+    * 3 . Input password (linked to account)
+    * 4 . Press login 
+
+* Actual results: Current app user is able to input personal email address and password which allows the user to login into his/her personal account. A small notification indicates "logged in". 
