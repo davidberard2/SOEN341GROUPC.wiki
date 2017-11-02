@@ -1,9 +1,9 @@
 ## Content 
 * [App Image Icon Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#app-image-icon-test)
 * [Advanced Search Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#advanced-search-test)
-* [Settings Icon Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#setting-icon-test)
+* [Settings Icon Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#settings-icon-test)
 * [Home Listings Page Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#home-listing-page-test)
-* [Item's Description Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#item's-description-test)
+* [Item's Description Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#items-description-test)
 * [Bottom Menu Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#bottom-menu-test)
 * [Sign Up Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#sign-up-test)
 * [Login Button Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#login-button-test)
