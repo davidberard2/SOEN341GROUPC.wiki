@@ -51,4 +51,12 @@ While browsing the listing's page, I would like to be able to save/favourite/boo
 
 **[Add Item(s) for Sale](https://github.com/davidberard2/SOEN341GROUPC/issues/48)**  
 
-As a seller, I would like to add my item(s) for sale on the application. Hence, when logged into my account, I would be able to add my item(s) for sale on the home listings page by a click of a button. Essentially, when pressing the button, a form would appear prompting me to add the item's description (ie name, price, short description).
+As a seller, I would like to add my item(s) for sale on the application. Hence, when logged into my account, I would be able to add my item(s) for sale by a click of a button. Essentially, when pressing the button, a form would appear prompting me to add the item's description (ie name, price, short description).
+
+**[Menu Enhancement](https://github.com/davidberard2/SOEN341GROUPC/issues/55)**  
+
+As a seller, I would like to add items for sale easily. Therefore, the add item functionality should be easily access from the bottom menu, in other words, I could perform this action on any page. 
+
+**[Profile Enhancement](https://github.com/davidberard2/SOEN341GROUPC/issues/56)**  
+
+As an app user, I would like to edit my profile information. Hence, my personal information should be editable at my convenience. For example, if my address and phone number change, I should be able to easily edit my information under my profile. Furthermore, I should be able to edit my profile picture as often as I want.
