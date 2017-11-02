@@ -6,6 +6,7 @@
 * Expected results
 * Steps to achieve end goal
 * Actual results
+PASS/FAIL
 
 ### [App Image Icon Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
 * This test will evaluate if the app image icon (a lime) is apparent on different platforms.
@@ -22,7 +23,7 @@
     * 2 . Download the app on an android phone 
     * 3 . Locate the app, by looking at the app image icon
 
-* Actual results: The app image icon (a lime) appears on both the emulator and an android phone 
+* Actual results: The app image icon (a lime) appears on both the emulator and an android phone. / PASS
 
 
 ### [Advanced Search Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
@@ -35,7 +36,7 @@
     * 5 . Tap a letter from the keypad (preferably one contained in the listings name) 
     * 6 . Repeat step 3 until desired filtering is achieved 
 
-* Actual results: When a letter is added to the current string in the search, the filtering is atomically updated and displays the listings containing the current string of letter(s) inputted. When there is no input by the user, listings does not change.
+* Actual results: When a letter is added to the current string in the search, the filtering is atomically updated and displays the listings containing the current string of letter(s) inputted. When there is no input by the user, listings does not change. / PASS
 
 
 ### [Settings Icon Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
@@ -46,7 +47,7 @@
     * 2 . Locate and navigate to the home listings page (top right)
     * 3 . Press the settings icon 
 
-* Actual results: The settings icon is visible on the home listings page. Moreover, when clicking the icon, both the login and sign up button appear, when logged out. On the other hand, only the logout buttons appears when logged in.
+* Actual results: The settings icon is visible on the home listings page. Moreover, when clicking the icon, both the login and sign up button appear, when logged out. On the other hand, only the logout buttons appears when logged in. / PASS
 
 
 ### [Home Listings Page Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
@@ -58,7 +59,7 @@
     * 3 . Try scrolling the page (the scrolling should be limited to the number of items displayed)
 
 
-* Actual results: Items' cards is apparent along with their respective name, price and picture. Thus, the page length depends on the number of items and therefore has the infinite scroll capability.
+* Actual results: Items' cards is apparent along with their respective name, price and picture. Thus, the page length depends on the number of items and therefore has the infinite scroll capability. / PASS
 
 
 ### [Item's Description Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
@@ -69,7 +70,7 @@
     * 2 . Locate and navigate to the home listings page with the bottom menu (left most tab)
     * 3 . Select & click on an item which you would like more information about
 
-* Actual results: When clicking on any item for sale, its name, picture, price and a short description is visible.
+* Actual results: When clicking on any item for sale, its name, picture, price and a short description is visible. / PASS
 
 
 ### [Bottom Menu Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
@@ -83,7 +84,24 @@
     * 5 . Locate and navigate to the profile page with the bottom menu (right of add item tab)
     * 6 . Locate and navigate to the favourites page with the bottom menu (right most tab)
 
-* Actual results: Every tab in the bottom menu works and represents the correct content (the exact content for each page is represented in another test).
+* Actual results: Every tab in the bottom menu works and represents the correct content (the exact content for each page is represented in another test). / PASS
+
+
+### [Sign Up Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
+* This test will evaluate if the user is able to input the required date and to successfully sign up, hence create a new account.
+* Expected results: The new app user should be able to input his/her personal information in order to create an account. Once the account is created, the user could use the login feature. 
+* The user should: * This is for any sign up button throughout the app*
+    * 1 . Press sign up button
+    * 2 . Input first name
+    * 3 . Input last name
+    * 4 . Input email address 
+    * 5 . Input phone number
+    * 6 . Input ZIP code
+    * 7 . Input phone number
+    * 8 . Input/ confirm phone number
+    * 9 . Press sign up
+
+* Actual results: The new app user is able to input first personal information in order to create an account. Once the account is created, the user could use the login feature. When the sign up button is pressed, a notification appears stating "signed up". / PASS
 
 
 ### [Login Button Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
@@ -95,4 +113,6 @@
     * 3 . Input password (linked to account)
     * 4 . Press login 
 
-* Actual results: Current app user is able to input personal email address and password which allows the user to login into his/her personal account. A small notification indicates "logged in". 
+* Actual results: Current app user is able to input personal email address and password which allows the user to login into his/her personal account. A small notification indicates "logged in". / PASS
+
+
