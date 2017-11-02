@@ -137,3 +137,18 @@
     * 8 . User can either logout or continue browsing the listings page 
 
 * Actual results: The profile page is fully customizable when the user is logged in under his/her account.Once finished with their modifications, users can either logout from the profile page or continue browsing the listings page. / **PASS**
+
+
+### [Favorite Page Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
+* Expected results: Current app users should be able to view their list of favorite items in the favorites listing page. 
+The item cards should be displayed exactly as those in the home listings page
+* The user should: 
+    * 1 . Launch the app
+    * 2 . Locate and select favorites tab on bottom menu bar (last tab to the right)
+    * 3 . If logged out, sign in by going to the profile page.
+    * 4 . When logged in, the user can view and select item listing in the favorites listing page.
+
+* Actual results:  The favorites listing page is filled with all the favorite items of the current user. The item cards
+are displayed exactly as those in the home listings page./ **PASS**
+
+
