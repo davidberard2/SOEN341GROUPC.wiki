@@ -13,8 +13,8 @@
 * [Meeting 8](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-8) on October 04, 2017
 * [Meeting 9](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-9) on October 06, 2017
 * [Meeting 10](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-10) on October 10, 2017
-* [Meeting 11](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-11) on October 11, 2017
 ### Milestone 3
+* [Meeting 11](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-11) on October 11, 2017
 * [Meeting 12](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-12) on October 13, 2017
 * [Meeting 13](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-13) on October 16, 2017
 * [Meeting 14](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-14) on October 18, 2017
@@ -24,6 +24,9 @@
 * [Meeting 17](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-17) on October 23, 2017
 * [Meeting 18](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-18) on October 25, 2017
 * [Meeting 19](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-19) on October 27, 2017
+* [Meeting 20](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-19) on October 30, 2017
+* [Meeting 21](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-19) on November 1, 2017
+### Milestone 5
 
 ## Meeting Minutes
 
@@ -514,4 +517,53 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
 
   
 **Next meeting**  
-Monday, October 30 2017 at 12h30, on Slack.  
+Monday, October 30 2017 at 13h10, on Slack.  
+
+
+## Meeting #20
+**Call to order**  
+The scrum meeting was held at 13h10 on October 30, 2017 on Slack.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Project updates   
+  
+**Accomplished actions**
+* Update status on the team member’s tasks for Sprint 4.
+* The coding practices/styles wiki page is complete. The acceptance tests, profile enhancement, adding items for sale and the favourites list are in progress.
+* The Travis CI is now functional. Fixed the issue where the unit test were not automated. This resolved issue is currently waiting for reviews.
+  
+**Adjournment**  
+The meeting was adjourned at 13h20.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Wednesday, November 1 2017 at 11h30, H431. 
+
+
+## Meeting #21
+**Call to order**  
+The scrum meeting was held at 11h30 on November 1, 2017 at Concordia University H431.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Project updates (sprint 4) and last push before the deadline (November 2nd 2017) 
+  
+**Accomplished actions**
+* Update on tasks for sprint 4: 
+    * Acceptance are nearly complete, only waiting for the add items feature to be completed in order to perform the required tests.
+    * Profile enhancements currently under review (Pull request).
+    * Favourites list and add items are still in progress.
+    * The burndown chart will created as soon as all issues related to sprint 4 are closed.
+    * Planning for sprint 5 shall be documented in the issues. 
+  
+**Adjournment**  
+The meeting was adjourned at 11h50.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Friday, November 3rd 2017 at 12h15, Concordia University H400-2.
