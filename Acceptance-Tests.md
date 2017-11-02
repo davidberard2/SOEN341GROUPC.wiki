@@ -66,7 +66,7 @@
     * 3 . Try scrolling the page (the scrolling should be limited to the number of items displayed)
 
 
-* Actual results: Items' cards is apparent along with their respective name, price and picture. Thus, the page length depends on the number of items and therefore has the infinite scroll capability. /** PASS**
+* Actual results: Items' cards is apparent along with their respective name, price and picture. Thus, the page length depends on the number of items and therefore has the infinite scroll capability. / ** PASS**
 
 
 ### [Item's Description Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
