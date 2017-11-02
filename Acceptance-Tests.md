@@ -139,7 +139,7 @@
 * Actual results: The profile page is fully customizable when the user is logged in under his/her account.Once finished with their modifications, users can either logout from the profile page or continue browsing the listings page. / **PASS**
 
 
-### [Favorite Page Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
+### [Favorites Page Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
 * Expected results: Current app users should be able to view their list of favorite items in the favorites listing page. 
 The item cards should be displayed exactly as those in the home listings page
 * The user should: 
