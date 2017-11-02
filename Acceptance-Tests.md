@@ -32,7 +32,7 @@
     * 1 . Launch the app 
     * 2 . Locate and go on the home listings page (far left bottom menu icon)
     * 4 . Locate and press in the input search area (top of page) 
-    * 5 . Tap a random letter from the keypad 
+    * 5 . Tap a letter from the keypad (preferably one contained in the listings name) 
     * 6 . Repeat step 3 until desired filtering is achieved 
 
 * Actual results: When a letter is added to the current string in the search, the filtering is atomically updated and displays the listings containing the current string of letter(s) inputted. When there is no input by the user, listings does not change.
@@ -40,12 +40,47 @@
 
 ### [Settings Icon Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
 * This test will evaluate if the settings icon is visible and functional.
-* Expected results: The settings icon should be visible on all fragments. Moreover, when clicking the icon, both the login ... should ....
+* Expected results: The settings icon should be visible on the home listings page. Moreover, when clicking the icon, both the login and sign up button should appear, if logged out. Additionally, only the logout button should appear when logged in.
 * The user should: 
     * 1 . Launch the app 
-    * 2 . Locate and go one of the pages (top right)
+    * 2 . Locate and navigate to the home listings page (top right)
     * 3 . Press the settings icon 
-    * 4 . If logged in, a logout button should appear. If logged out out, go to step 5
-    * 5 . If logged out, a login button should appear
 
-* Actual results:
+* Actual results: The settings icon is visible on the home listings page. Moreover, when clicking the icon, both the login and sign up button appear, when logged out. On the other hand, only the logout buttons appears when logged in.
+
+
+### [Home Listings Page Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
+* This test will evaluate if items with their attributes appear on the listings page. Additionally, it will check if it is an infinite scroll page which depends on the number of items listed.
+* Expected results: Items' cards should be apparent with their respective name, price and picture. Thus, the page length should depend on the number of items and therefore should be an infinite scroll page.
+* The user should: 
+    * 1 . Launch the app 
+    * 2 . Locate and navigate to the home listings page with the bottom menu (left most tab)
+    * 3 . Try scrolling the page (the scrolling should be limited to the number of items displayed)
+
+
+* Actual results: Items' cards is apparent along with their respective name, price and picture. Thus, the page length depends on the number of items and therefore has the infinite scroll capability.
+
+
+### [Item's Description Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
+* This test will evaluate if each item for sale contains a the following name, picture, price and short description.
+* Expected results: When clicking on any item for sale, its name, picture, price and a short description should be visible.
+* The user should: 
+    * 1 . Launch the app 
+    * 2 . Locate and navigate to the home listings page with the bottom menu (left most tab)
+    * 3 . Select & click on an item which you would like more information about
+
+* Actual results: When clicking on any item for sale, its name, picture, price and a short description is visible.
+
+
+### [Bottom Menu Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
+* This test will evaluate if each tab in the bottom menu work and illustrates the correct content.
+* Expected results: Each tab in the bottom menu should work and represents the correct content. Menu tabs include: home listings, search, add item, profile and favourites.
+* The user should: 
+    * 1 . Launch the app 
+    * 2 . Locate and navigate to the home listings page with the bottom menu (left most tab)
+    * 3 . Locate and navigate to the search page with the bottom menu (right of home listings tab)
+    * 4 . Locate and navigate to the add item page with the bottom menu (right of home search tab)
+    * 5 . Locate and navigate to the profile page with the bottom menu (right of add item tab)
+    * 6 . Locate and navigate to the favourites page with the bottom menu (right most tab)
+
+* Actual results: Every tab in the bottom menu works and represents the correct content (the exact content for each page is represented in another test).
