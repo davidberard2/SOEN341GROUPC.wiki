@@ -1,12 +1,19 @@
 ## Content 
+* [App Image Icon Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests/App-Image-Icon-Test)
+* Advanced Search Test
+* Settings Icon Test
+* Home Listings Page Test
+* Item's Description Test
+* Bottom Menu Test
+* Sign Up Test
+* [Login Button Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests/Login-Button-Test)
+* Profile Page Test
+* Favourites Test
+* Add item Test
+
+***
 
 
-### Test (User Story)
-* Brief overview 
-* Expected results
-* Steps to achieve end goal
-* Actual results
-PASS/FAIL
 
 ### [App Image Icon Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
 * This test will evaluate if the app image icon (a lime) is apparent on different platforms.
@@ -114,5 +121,3 @@ PASS/FAIL
     * 4 . Press login 
 
 * Actual results: Current app user is able to input personal email address and password which allows the user to login into his/her personal account. A small notification indicates "logged in". / PASS
-
-
