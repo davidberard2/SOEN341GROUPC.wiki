@@ -8,7 +8,7 @@
 * [Sign Up Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#sign-up-test)
 * [Login Button Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#login-button-test)
 * [Profile Page Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#profile-page-test)
-* [Favourites Page Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#favourites-page-test)
+* [Favorites Page Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#favorites-page-test)
 * [Add item Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#add-item-test)
 
 ***
@@ -149,6 +149,6 @@ The item cards should be displayed exactly as those in the home listings page
     * 4 . When logged in, the user can view and select item listing in the favorites listing page.
 
 * Actual results:  The favorites listing page is filled with all the favorite items of the current user. The item cards
-are displayed exactly as those in the home listings page./ **PASS**
+are displayed exactly as those in the home listings page. / **PASS**
 
 
