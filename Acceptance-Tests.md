@@ -121,3 +121,19 @@
     * 4 . Press login 
 
 * Actual results: Current app user is able to input personal email address and password which allows the user to login into his/her personal account. A small notification indicates "logged in". / **PASS**
+
+
+### [Profile Page Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
+* This test will evaluate if the current app users with an account can access his/her profile and change their personal information.
+* Expected results: Current app users should be able to login and change their personal information at their own discretion, this includes name, address, profile picture, etc. Once finished, they could simply press the logout button.
+* The user should: 
+    * 1 . Launch the app
+    * 2 . Locate and select profile tab on bottom menu bar (second to last tab to the right)
+    * 3 . If logged out, select sign up (if no account) or login with email and password
+    * 4 . When logged in, user can select the text field they wish to modify
+    * 5 . Modify the text field 
+    * 6 . Repeat step 4 and 5 to their discretion
+    * 7 . User may also choose to change the image my selecting the image of their choice 
+    * 8 . User can either logout or continue browsing the listings page 
+
+* Actual results: The profile page is fully customizable when the user is logged in under his/her account.Once finished with their modifications, users can either logout from the profile page or continue browsing the listings page. / **PASS**
