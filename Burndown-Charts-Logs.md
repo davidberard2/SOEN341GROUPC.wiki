@@ -7,4 +7,5 @@
 ## Sprint 3
 ![bc3](https://user-images.githubusercontent.com/22185426/31837963-ca47e6e2-b5a8-11e7-84da-9c198b2af11d.png)
 
-##### The sprints above demonstrate that the issues were closed only at the deadline. Therefore, in order to demonstrate a better team performs, issues should be closed as soon as they are completed. Thus, next sprint, the burndown chart will be more representative.
+## Sprint 4
+![BD4](https://user-images.githubusercontent.com/22185426/32360132-80a90058-c029-11e7-9a3d-59d5990e8aed.png)
