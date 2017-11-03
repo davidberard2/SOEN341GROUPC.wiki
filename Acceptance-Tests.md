@@ -140,6 +140,7 @@
 
 
 ### [Favorites Page Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
+* This test will evaluate if the user can add items to his favourites list.
 * Expected results: Current app users should be able to view their list of favorite items in the favorites listing page. 
 The item cards should be displayed exactly as those in the home listings page
 * The user should: 
@@ -152,3 +153,13 @@ The item cards should be displayed exactly as those in the home listings page
 are displayed exactly as those in the home listings page. / **PASS**
 
 
+### [Add Item(s) Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
+* This test will evaluate if a user can add an item for sale.
+* Expected results: When pressing the "add item" button (the "+" sign on the bottom menu), a new page with a form should appear. The form should contain the following text input fields: item's name, price and description. When the inputs are filled, the user should be able to press the "add item" button in order to add this item to the listings' page.
+* The user should: 
+    * 1 . Launch the app 
+    * 2 . Locate and press on the add items tab (bottom menu, "+" sign) 
+    * 3 . On the new page, input the required data in the text fields: item's name, price and description
+    * 4 . Press on the "add item" button to add the item to the listing's page
+
+* Actual results: When pressing the "add item" button (the "+" sign on the bottom menu), a new page with a form appears. The form contains the following text input fields: item's name, price and description. When the inputs are filled, the user is able to press the "add item" button in order to add this item to the listings' page. / **PASS**
