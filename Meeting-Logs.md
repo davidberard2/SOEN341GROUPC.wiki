@@ -27,7 +27,9 @@
 * [Meeting 20](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-20) on October 30, 2017
 * [Meeting 21](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-21) on November 1, 2017
 ### Milestone 5
-
+* [Meeting 22](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-22) on November 3, 2017
+* [Meeting 23](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-23) on November 6, 2017
+* [Meeting 24](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-24) on November 8, 2017
 ## Meeting Minutes
 
 
@@ -567,3 +569,81 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
   
 **Next meeting**  
 Friday, November 3rd 2017 at 12h15, Concordia University H400-2.
+
+
+## Meeting #22
+**Call to order**  
+The meeting was held at 12h15 on November 03, 2017 at Concordia University H400-2.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, Evan Mateo, Xintong Chen, Karen Bie, Kayne Herrmann and Giancarlo Sierra (TA).  
+  
+**Open issues**
+* Weekly update meeting with Giancarlo (TA)  
+* Planning for Sprint 5 (team)
+  
+**Accomplished actions**
+* Weekly meeting topics: 
+    * Giancarlo asked what was completed for sprint 4. He requested to send the APK as soon as we fixed issues regarding the gradle update in order to test the app.
+    * He also went briefly over the understand tool, which the team will use to extract metrics in sprint 5. The criteria for sprint 5 will be made available by the 8th or 9th of November.
+* Team members' update
+    * For sprint 5, the team confirmed that we need to enhance the overall visual appearance of the app. Therefore, we will base ourselves on _Material Design_ from Google. Furthermore, some refactoring for code quality and fixing bugs will be done over the weekend. 
+                                                                      
+  
+**Adjournment**  
+The meeting was adjourned at 12h50.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+
+  
+**Next meeting**  
+Monday, November 06 2017 at 12h45, on Slack.  
+
+
+## Meeting #23
+**Call to order**  
+The scrum meeting was held at 12h45 on November 06, 2017 on Slack.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Project updates (Sprint 5) 
+  
+**Accomplished actions**
+* Evan sent the APK which is now running without any issues.
+* Some refactoring was also done: code redundancy, hence methods were created instead.
+* All issues we think that are currently necessary for the app's functionality, have been created.
+* Team members will be starting their parts early next week, other class assignments are taken precedence for the moment.
+  
+**Adjournment**  
+The meeting was adjourned at 13h20.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Wednesday, November 1 2017 at 11h30, H431. 
+
+
+## Meeting #24
+**Call to order**  
+The scrum meeting was held at 11h30 on November 8, 2017 at Concordia University H431.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Project updates (Sprint 5)
+  
+**Accomplished actions**
+* The architectural diagram was started and will be posted on GitHub in order to undergo peer review. 
+* Favourites list is nearly completed, only minor bug fixes need to be done.
+* UI design remodelling has started.
+* Understand tool needs to be tested before meeting with Giancarlo on Friday in order to receive his feedback.
+  
+**Adjournment**  
+The meeting was adjourned at 11h40.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Friday, November 10 2017 at 12h15, Concordia University H400-2.
+
+
