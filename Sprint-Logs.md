@@ -45,12 +45,21 @@
 ## Sprint #4
 
 **Features**
-1) Report Function
-2) Add item(s) for sale
-3) Favourites List
+1) Add item(s) for sale
+2) Favourites List
 
 **Tasks**
 * Architecture (block diagram) 
 * Continuous Integration with test infrastructure ready
 * Bug fixing
 * Plan tasks for sprint 5
+
+## Sprint #5
+**Features**
+1) Favourites List (In progress)
+2) Report User (if time allows)
+
+**Tasks**
+* Architecture (block diagram) 
+* Continuous Integration with test infrastructure ready
+* Bug fixing
