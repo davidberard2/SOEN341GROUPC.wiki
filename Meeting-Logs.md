@@ -31,6 +31,8 @@
 * [Meeting 23](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-23) on November 6, 2017
 * [Meeting 24](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-24) on November 8, 2017
 * [Meeting 25](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-25) on November 10, 2017
+* [Meeting 26](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-26) on November 13, 2017
+
 ## Meeting Minutes
 
 
@@ -676,3 +678,26 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
 Monday, November 13 2017 at 16h00, on Slack.  
 
 
+## Meeting #26
+**Call to order**  
+The scrum meeting was held at 16h00 on November 13, 2017 on Slack.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Project updates (Sprint 5) 
+  
+**Accomplished actions**
+* Architecture diagram was uploaded to the Github for review (team members are currently reviewing). 
+* More (meaningful) unit tests have been performed
+* Favourites list feature is nearly complete (still minor changes to do before accepting the pull request).
+* Some code refactoring such as eliminating redundancies and adding comments has been undertaken.
+* The Wiki will be up to date on Wednesday (all missing user stories, acceptance tests).
+
+**Adjournment**  
+The meeting was adjourned at 16h20.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Wednesday, November 15 2017 at 11h30, H431. 
