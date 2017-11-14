@@ -30,6 +30,7 @@
 * [Meeting 22](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-22) on November 3, 2017
 * [Meeting 23](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-23) on November 6, 2017
 * [Meeting 24](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-24) on November 8, 2017
+* [Meeting 25](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-25) on November 10, 2017
 ## Meeting Minutes
 
 
@@ -645,5 +646,33 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
   
 **Next meeting**  
 Friday, November 10 2017 at 12h15, Concordia University H400-2.
+
+
+## Meeting #25
+**Call to order**  
+The meeting was held at 12h15 on November 10, 2017 at Concordia University H400-2.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, Evan Mateo, Xintong Chen, Karen Bie, Kayne Herrmann and Giancarlo Sierra (TA).  
+  
+**Open issues**
+* Weekly update meeting with Giancarlo (TA)  
+* Planning for Sprint 5 (team)
+  
+**Accomplished actions**
+* Weekly meeting topics: 
+    * Giancarlo confirmed that the team is on the right path and we should continue giving as much effort for the last two sprints.
+    * He briefly went over the requirements for sprint 5, such as organizing the directory, the architecture block and to continue doing meaningful unit testing to really put our app to the test.
+* Team members' update
+    * The architecture is nearly completed and will be posted on Github on the weekend so the team can review. Some refactoring will be needed (as a whole), as well as new user story need to be created and thus acceptance as well (for the UI design). The favourites list will be completed for this sprint.  
+                                                                      
+  
+**Adjournment**  
+The meeting was adjourned at 12h45.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+
+  
+**Next meeting**  
+Monday, November 13 2017 at 16h00, on Slack.  
 
 
