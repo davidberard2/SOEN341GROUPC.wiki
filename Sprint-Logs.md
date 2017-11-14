@@ -63,4 +63,17 @@
 **Tasks**
 * Architecture (block diagram) 
 * Continuous Integration with test infrastructure ready
+* Directory and package structure 
+* Acceptance tests for new user stories
+* Bug fixing
+
+
+## Sprint #6
+**Features**
+1) UI enhancements 
+
+**Tasks**
+* Continuous Integration with test infrastructure ready
+* Metrics 
+* Report 
 * Bug fixing
