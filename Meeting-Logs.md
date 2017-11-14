@@ -590,7 +590,7 @@ Daniel Anthony Romero, Loïc Huss, Alex Hayeur, Evan Mateo, Xintong Chen, Karen 
     * Giancarlo asked what was completed for sprint 4. He requested to send the APK as soon as we fixed issues regarding the gradle update in order to test the app.
     * He also went briefly over the understand tool, which the team will use to extract metrics in sprint 5. The criteria for sprint 5 will be made available by the 8th or 9th of November.
 * Team members' update
-    * For sprint 5, the team confirmed that we need to enhance the overall visual appearance of the app. Therefore, we will base ourselves on _Material Design_ from Google. Furthermore, some refactoring for code quality and fixing bugs will be done over the weekend. 
+    * By sprint 6, the team confirmed that we need to enhance the overall visual appearance of the app. Therefore, we will base ourselves on _Material Design_ from Google. Furthermore, some refactoring for code quality and fixing bugs will be done over the weekend. 
                                                                       
   
 **Adjournment**  
