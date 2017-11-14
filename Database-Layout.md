@@ -2,12 +2,12 @@ This is the data layout that we will be using in our Firebase database. Since ev
 
 Firebase has two main sections: Authentication (where login data i.e. email is kept along with an encrypted password) and Database (where the rest of the data is stored).
 
-Authentication format: 
+## Authentication
 - Identifier: User's email
 - User UID: User's unique identifier string
 - Password: Encrypted password. Not accessible. Authentication is handled by Firebase. This means that you send an identifier (email) to firebase along with a string password, and Firebase will respond whether or not the login was successful.
 
-Database format:
+## Database
 Items: Parent of all items.
 - Item id: Parent of item data. Needs to be a unique item id.
   - Name: Name of the item
@@ -18,13 +18,13 @@ Items: Parent of all items.
   - CategoryID: ID of the category to which it belongs.
   - SubCategoryID: ID of the sub-category to which it belongs.
 
-Categories: Parent of all categories.
+## Categories: Parent of all categories
 - CategoryID: Parent of all sub-categories. Needs to be a unique category id.
   - Name: Name of the Category        
   - SubcategoryID: Parent of subcategory information.     
      - Name: Name of the subcategory
 
-UserData: Parent of all users' data
+## UserData: Parent of all users' data
 - UID: Firebase's Unique Identifier for that user.
   - Favorites: 
     - Item Id: true
