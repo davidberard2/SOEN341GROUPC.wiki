@@ -26,7 +26,8 @@ Categories: Parent of all categories.
 
 UserData: Parent of all users' data
 - UID: Firebase's Unique Identifier for that user.
-  - Favorites: ID of favorite items
+  - Favorites: 
+    - Item Id: true
   - FirstName: First name of the user
   - ImageURL: URL of user's profile image
   - LastName: Last name of the user
