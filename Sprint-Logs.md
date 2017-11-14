@@ -3,9 +3,10 @@
 ### Content
 * [Sprint 1](https://github.com/davidberard2/SOEN341GROUPC/wiki/Sprint-Logs#sprint-1) (September 15th - September 22nd)
 * [Sprint 2](https://github.com/davidberard2/SOEN341GROUPC/wiki/Sprint-Logs#sprint-2) (September 23nd - October 4th)
-* [Sprint 3](https://github.com/davidberard2/SOEN341GROUPC/wiki/Sprint-Logs#sprint-3) (October 5th October 18th)
-* [Sprint 4](https://github.com/davidberard2/SOEN341GROUPC/wiki/Sprint-Logs#sprint-4) (October 19th November 2nd)
-* [Sprint 5](https://github.com/davidberard2/SOEN341GROUPC/wiki/Sprint-Logs#sprint-5) (November 2nd November 16th)
+* [Sprint 3](https://github.com/davidberard2/SOEN341GROUPC/wiki/Sprint-Logs#sprint-3) (October 5th - October 18th)
+* [Sprint 4](https://github.com/davidberard2/SOEN341GROUPC/wiki/Sprint-Logs#sprint-4) (October 19th - November 2nd)
+* [Sprint 5](https://github.com/davidberard2/SOEN341GROUPC/wiki/Sprint-Logs#sprint-5) (November 2nd - November 16th)
+* [Sprint 6](https://github.com/davidberard2/SOEN341GROUPC/wiki/Sprint-Logs#sprint-6) (November 16th - November 30th)
 
 ## Sprint #1
 **Features**
