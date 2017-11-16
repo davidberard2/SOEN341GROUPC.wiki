@@ -29,6 +29,9 @@ I would like to have a page were all my personal data gets stored so I can view 
 
 I would like to easily navigate, through the listings, inbox, system settings and profile page, hence the main tabs. This menu bar should be place at the bottom of the page, horizontally. This would allow more content (items for sale) to be displayed on my phone screen since the menu bar will only take minimal space.
 
+**[Home Listings Page](https://github.com/davidberard2/SOEN341GROUPC/issues/9)**
+
+I would like to see all items for sale on one single page, which will have an infinitely scroll capability (until I reach the maximum number of items displayed). Each item for sale on the page should ultimately have a picture, a name and a price. Furthermore, if interested by an item, I should be able to click on it (further actions will be explained in a separate user story).  
 
 ## Sprint #3
    
