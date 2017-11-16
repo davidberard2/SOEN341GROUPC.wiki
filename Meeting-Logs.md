@@ -32,6 +32,8 @@
 * [Meeting 24](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-24) on November 8, 2017
 * [Meeting 25](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-25) on November 10, 2017
 * [Meeting 26](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-26) on November 13, 2017
+* [Meeting 27](https://github.com/davidberard2/SOEN341GROUPC/wiki/Meeting-Logs#meeting-27) on November 15, 2017
+### Milestone 6
 
 ## Meeting Minutes
 
@@ -701,3 +703,27 @@ Minutes submitted by Kayne Herrmann, approved by GROUP C.
   
 **Next meeting**  
 Wednesday, November 15 2017 at 11h30, H431. 
+
+
+## Meeting #27
+**Call to order**  
+The scrum meeting was held at 11h30 on November 15, 2017 at Concordia University H431.  
+  
+**Attendees**  
+Daniel Anthony Romero, Loïc Huss, Alex Hayeur, David Bérard, Evan Mateo, Xintong Chen, Karen Bie and Kayne Herrmann.
+  
+**Open issues**
+* Project updates (Sprint 5)
+  
+**Accomplished actions**
+* The enhanced/modified version of the architectural design was presented to all team members. Questions were asked and answered regarding the design. The modified version will be posted again on GitHub so that it can be reviewed.
+* Multiple unit test are being created. However, we are having issues with Travis CI again. Hence, we are currently trying to fix it. 
+* The repo files/folders will be looked at in order to assure that everything is organized and group together.
+* The UI enhancement design will be started shortly (expected to be done for sprint 6)
+* The issue of having more acceptance test than user stories has been solved (a user story had been mistakenly deleted). 
+**Adjournment**  
+The meeting was adjourned at 11h50.  
+Minutes submitted by Kayne Herrmann, approved by GROUP C.  
+  
+**Next meeting**  
+Friday, November 17 2017 at 12h15, Concordia University H400-2.
