@@ -123,7 +123,7 @@
 * Actual results: Current app user is able to input personal email address and password which allows the user to login into his/her personal account. A small notification indicates "logged in". / **PASS**
 
 
-### [Profile Page Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
+### [Profile Page Test (includes ehancements](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
 * This test will evaluate if the current app users with an account can access his/her profile and change their personal information.
 * Expected results: Current app users should be able to login and change their personal information at their own discretion, this includes name, address, profile picture, etc. Once finished, they could simply press the logout button.
 * The user should: 
