@@ -1,13 +1,13 @@
 ## Content 
 * [App Image Icon Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#app-image-icon-test)
 * [Advanced Search Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#advanced-search-test)
-* [Settings Icon Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#settings-icon-test)
-* [Home Listings Page Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#home-listings-page-test)
+* [Settings Icon Test(part of menu enhancements)](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#settings-icon-test)
+* [Home Listings Page Test (incl. item picture)](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#home-listings-page-test)
 * [Item's Description Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#items-description-test)
-* [Bottom Menu Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#bottom-menu-test)
+* [Menu Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#bottom-menu-test)
 * [Sign Up Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#sign-up-test)
 * [Login Button Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#login-button-test)
-* [Profile Page Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#profile-page-test)
+* [Profile Page Test(incl. enhancements)](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#profile-page-test)
 * [Favorites Page Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#favorites-page-test)
 * [Add item Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#add-item-test)
 
@@ -80,7 +80,7 @@
 * Actual results: When clicking on any item for sale, its name, picture, price and a short description is visible. / **PASS**
 
 
-### [Bottom Menu Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
+### [Menu Test](https://github.com/davidberard2/SOEN341GROUPC/issues/60)
 * This test will evaluate if each tab in the bottom menu work and illustrates the correct content.
 * Expected results: Each tab in the bottom menu should work and represents the correct content. Menu tabs include: home listings, search, add item, profile and favourites.
 * The user should: 
