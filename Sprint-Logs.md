@@ -59,13 +59,14 @@
 ## Sprint #5
 **Features**
 1) Favourites List (In progress)
-2) Report User (if time allows)
+2) Advanced and Category Search
 
 **Tasks**
 * Architecture (block diagram) 
 * Continuous Integration with test infrastructure ready
 * Directory and package structure 
 * Acceptance tests for new user stories
+* Create new user story with corresponding acceptance test (advanced and category test)
 * Bug fixing
 
 
