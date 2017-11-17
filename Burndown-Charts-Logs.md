@@ -11,4 +11,4 @@
 ![s4](https://user-images.githubusercontent.com/22185426/32930787-b9c74466-cb2e-11e7-9888-0d7d625d06cf.png)
 
 ## Sprint 5
-![s5](https://user-images.githubusercontent.com/22185426/32930801-c7f14244-cb2e-11e7-8e5c-7bb6257f27f8.png)
+![s5](https://user-images.githubusercontent.com/22185426/32960049-92805312-cb91-11e7-90f7-26035face31f.png)
