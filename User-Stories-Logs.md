@@ -5,12 +5,8 @@
 * [Sprint 2](https://github.com/davidberard2/SOEN341GROUPC/wiki/User-Stories-Logs#sprint-2) 
 * [Sprint 3](https://github.com/davidberard2/SOEN341GROUPC/wiki/User-Stories-Logs#sprint-3) 
 * [Sprint 4](https://github.com/davidberard2/SOEN341GROUPC/wiki/User-Stories-Logs#sprint-4) 
-
-## Backlog
-
-**[Report User](https://github.com/davidberard2/SOEN341GROUPC/issues/25)**  
-
-I purchased a set of bicycle tires from a person, but when they arrived they were in much worse condition than the seller advertised. I would like a way to report people on the app who do this so other people can be aware their good may be misleading. It could be a simple icon visible from their profile or their listings to warn others.
+* [Sprint 6](https://github.com/davidberard2/SOEN341GROUPC/wiki/User-Stories-Logs#sprint-6)
+ 
 
 ## Sprint #2
 **[Sign Up/Sign in](https://github.com/davidberard2/SOEN341GROUPC/issues/7)**
@@ -63,3 +59,12 @@ As a seller, I would like to add items for sale easily. Therefore, the add item 
 **[Profile Enhancement](https://github.com/davidberard2/SOEN341GROUPC/issues/56)**  
 
 As an app user, I would like to edit my profile information. Hence, my personal information should be editable at my convenience. For example, if my address and phone number change, I should be able to easily edit my information under my profile. Furthermore, I should be able to edit my profile picture as often as I want.
+
+## Sprint #6
+**[UI Design](https://github.com/davidberard2/SOEN341GROUPC/issues/75)**
+
+As a user, I would like the app to be appealing. In other words, I would like the style/design to be uniform and standard across all pages I navigate through. Thus, nice colour combinations, font size and button designs should be considered in order to create a great user experience. Furthermore, I would like the app to have a more meaningful name. This will ultimately help to promote the app but also to give it more credibility in the Google Play Store.
+
+**[Advanced Search](https://github.com/davidberard2/SOEN341GROUPC/issues/81)**
+
+As a user, I would like to have a different options when it comes to searching through the listings. Hence, I want the system to allow any user to browse classified items with ease. I believe that creating a hierarchy of categories and subcategories can solve this. A proper hierarchy should have more than 2 levels. For example, I like "Guitars", they should be a sub-category of items under a main category, which could be named something like "Musical Instruments". However, there are many sorts of guitars which should be separated to facilitate browsing, like "Acoustic Guitars" and "Electric Guitars". Furthermore, I would like to be able to filter my search by price. Therefore, I will be able to visualize and find all items that are in my price range.
