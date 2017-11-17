@@ -6,7 +6,7 @@ Teaching Assistant: Giancarlo Sierra
   
 ### Team Members
 | Username | Name | Student ID |
-| --- | --- | -------- |
+| --- | --- | --- |
 | `Alex-Hayeur` | Alex Hayeur | 40017682 |
 | `cxt714` | Chen Xintong | 40054128 |
 | `danielanthonyr` | Daniel-Anthony Romero | 27776861 |
