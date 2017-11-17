@@ -5,16 +5,16 @@ Professor: Dr. Emad Shihab
 Teaching Assistant: Giancarlo Sierra  
   
 ### Team Members
-| Username | Name |
-| --- | --- |
-| `Alex-Hayeur` | Alex Hayeur |  
-| `danielanthonyr` | Daniel-Anthony Romero |  
-| `davidberard2` | David Bérard |  
-| `melodyvibe` | Evan Mateo |  
-| `kwreen` | Karen Bie |
-| `kkhh001` | Kayne Herrmann |  
-| `LHuss` | Loïc Huss |  
-| `cxt714` | Xintong Chen |  
+| Username | Name | Student ID |
+| --- | --- | -------- |
+| `Alex-Hayeur` | Alex Hayeur |  |
+| `danielanthonyr` | Daniel-Anthony Romero |  |
+| `davidberard2` | David Bérard |  |
+| `melodyvibe` | Evan Mateo |  |
+| `kwreen` | Karen Bie |  |
+| `kkhh001` | Kayne Herrmann |  | 
+| `LHuss` | Loïc Huss |  |
+| `cxt714` | Xintong Chen |  |
   
 ## Setup
 Building and running the application requires Android Studio that can be found [here](https://developer.android.com/studio/index.html).  
