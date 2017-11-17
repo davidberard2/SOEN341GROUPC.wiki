@@ -7,14 +7,14 @@ Teaching Assistant: Giancarlo Sierra
 ### Team Members
 | Username | Name | Student ID |
 | --- | --- | -------- |
-| `Alex-Hayeur` | Alex Hayeur |  |
-| `danielanthonyr` | Daniel-Anthony Romero |  |
-| `davidberard2` | David Bérard |  |
-| `melodyvibe` | Evan Mateo |  |
-| `kwreen` | Karen Bie |  |
-| `kkhh001` | Kayne Herrmann |  | 
-| `LHuss` | Loïc Huss |  |
-| `cxt714` | Xintong Chen |  |
+| `Alex-Hayeur` | Alex Hayeur | 40017682 |
+| `cxt714` | Chen Xintong | 40054128 |
+| `danielanthonyr` | Daniel-Anthony Romero | 27776861 |
+| `davidberard2` | David Bérard | 40004440 |
+| `melodyvibe` | Evan Mateo | 27725167 |
+| `kwreen` | Karen Bie | 40018058 |
+| `kkhh001` | Kayne Herrmann | 40007153 | 
+| `LHuss` | Loïc Huss | 40000298 |
   
 ## Setup
 Building and running the application requires Android Studio that can be found [here](https://developer.android.com/studio/index.html).  
