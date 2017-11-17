@@ -9,7 +9,8 @@
 * [Login Button Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#login-button-test)
 * [Profile Page Test (incl. enhancements)](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#profile-page-test)
 * [Favorites Page Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#favorites-page-test)
-* [Add item Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#add-item-test)
+* [Add Item Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#add-item-test)
+* [Advanced and Category Search Test](https://github.com/davidberard2/SOEN341GROUPC/wiki/Acceptance-Tests#advanced-and-category-search-test)
 
 ***
 
@@ -164,3 +165,16 @@ are displayed exactly as those in the home listings page. / **PASS**
     * 5 . Press on the "add item" button to add the item to the listing's page
 
 * Actual results: When pressing the "add item" button (the "+" sign on the bottom menu), a new page with a form appears. The form contains the following text input fields: item's name, price, description and picture. When the inputs are filled, the user is able to press the "add item" button in order to add this item to the listings' page. / **PASS**
+
+
+### [Advanced and Category Search Test](https://github.com/davidberard2/SOEN341GROUPC/issues/81)
+* This test will evaluate if a user filter a search by name, price range and category (two level) 
+* Expected results: When inputing values in the name, price range and selecting the category field (not all should be required to be filled) and pressing the search button, only the items matching those input fields and categories should be returned and displayed. 
+* The user should: 
+    * 1 . Launch the app 
+    * 2 . Locate and press on search tab (bottom menu, magnifying glass icon) 
+    * 3 . On the advanced and category search page, input the desired data in the text fields: name or characters, price (min and max) 
+    * 4 . Select the category desired from the two pull down menus (two levels) if desired
+    * 5 . Press on the "Search" button 
+
+* Actual results: When inputing values in the name, price range and selecting the category field (not all are required to be filled) and pressing the search button, only the items matching those input fields and categories are returned and displayed.  / **PASS**
