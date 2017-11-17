@@ -168,8 +168,8 @@ are displayed exactly as those in the home listings page. / **PASS**
 
 
 ### [Advanced and Category Search Test](https://github.com/davidberard2/SOEN341GROUPC/issues/81)
-* This test will evaluate if a user filter a search by name, price range and category (two level) 
-* Expected results: When inputing values in the name, price range and selecting the category field (not all should be required to be filled) and pressing the search button, only the items matching those input fields and categories should be returned and displayed. 
+* This test will evaluate if a user can filter a search by name, price range and category (two level) 
+* Expected results: When inputing values in the name, price range field and selecting a category (not all should be required to be filled) and pressing the "search" button, only the items matching those input fields and categories should be returned and displayed. 
 * The user should: 
     * 1 . Launch the app 
     * 2 . Locate and press on search tab (bottom menu, magnifying glass icon) 
@@ -177,4 +177,4 @@ are displayed exactly as those in the home listings page. / **PASS**
     * 4 . Select the category desired from the two pull down menus (two levels) if desired
     * 5 . Press on the "Search" button 
 
-* Actual results: When inputing values in the name, price range and selecting the category field (not all are required to be filled) and pressing the search button, only the items matching those input fields and categories are returned and displayed.  / **PASS**
+* Actual results: When inputing values in the name, price range field and selecting the category (not all are required to be filled) and pressing the "search button", only the items matching those input fields and categories are returned and displayed.  / **PASS**
